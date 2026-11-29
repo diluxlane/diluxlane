@@ -2,13 +2,90 @@
   <img src="assets/profile/hero.webp" alt="Dilux Lane — Build. Learn. Iterate. An original cinematic technology workspace in black and crimson." width="100%">
 </p>
 
-<h1 align="center">Hey, I'm Dilux 👋</h1>
+<h1 align="center">Dilux Lane</h1>
 
 <p align="center">
-  <strong>AI-Native Builder &amp; Explorer · Building Zyberlane</strong><br>
-  Exploring AI, Robotics, Software Engineering, Automation, Cybersecurity and Immersive Technologies.<br>
-  Building at the intersection of engineering, technology and creativity.
+  <strong>AI-native developer · Creative technology explorer</strong><br>
+  Building digital experiences, interactive websites<br>
+  and experimental technologies through Zyberlane.
 </p>
+
+<p align="center">
+  My public repositories showcase selected projects,<br>
+  creative experiments and digital experiences.<br>
+  Application source code is maintained privately,<br>
+  while live experiences remain available to explore.
+</p>
+
+<p align="center">
+  <strong>Zyberlane</strong><br>
+  Digital Experiences &amp; Creative Technology<br><br>
+  <a href="https://zyberlane.com"><strong>Explore Zyberlane</strong></a>
+</p>
+
+## Project directory
+
+Approved public showcases. Application source code is maintained privately; each entry links to its showcase and its live website.
+
+### Selected Work
+
+| Project | Description | Website | Type |
+|---|---|---|---|
+| [Zyberlane](https://github.com/diluxlane/Zyberlane-Website-Showcase) | Official company website: services, selected work and project inquiry flow. | [Live](https://zyberlane.com) | Official brand |
+
+### Creative Websites
+
+| Project | Description | Website | Type |
+|---|---|---|---|
+| [Bloomframe](https://github.com/diluxlane/Bloomframe-Website-Showcase) | Cinematic scroll-driven storytelling experience. | [Live](https://bloomframe-zyberlane.vercel.app) |  |
+| [Reverie](https://github.com/diluxlane/Reverie-Website-Showcase) | Cinematic visual storytelling and immersive digital experience. | [Live](https://reverie-website-zyberlane.vercel.app) |  |
+| [Grain Theory](https://github.com/diluxlane/Grain-Theory-Website-Showcase) | Interactive analog photography concept with a 3D camera and film anatomy. | [Live](https://grain-theory-website-zyberlane.vercel.app) | Adapted |
+| [Morphe](https://github.com/diluxlane/Morphe-Website-Showcase) | Fashion editorial concept: form becomes motion. | [Live](https://morphe-website-zyberlane.vercel.app) | Adapted |
+| [Offgrid](https://github.com/diluxlane/Offgrid-Website-Showcase) | Interactive fashion and digital wardrobe concept. | [Live](https://offgrid-website-zyberlane.vercel.app) | Concept |
+| [Slowbrew](https://github.com/diluxlane/Slowbrew-Website-Showcase) | Cinematic craft cafe experience. | [Live](https://slowbrew-website-zyberlane.vercel.app) | Adapted |
+| [Wayfarer](https://github.com/diluxlane/Wayfarer-Website-Showcase) | Illustrated, scroll-driven nature journey. | [Live](https://wayfarer-website-zyberlane.vercel.app) | Adapted |
+| [Bentota Resort](https://github.com/diluxlane/Bentota-Resort-Concept-Showcase) | Hospitality website redesign concept. | [Live](https://bentota-resort-concept-zyberlane.vercel.app) | Concept |
+
+### Luxury &amp; Lifestyle Concepts
+
+| Project | Description | Website | Type |
+|---|---|---|---|
+| [Lumera](https://github.com/diluxlane/Lumera-Website-Showcase) | Luxury fragrance and interactive brand concept. | [Live](https://lumera-website-zyberlane.vercel.app) | Concept |
+| [Aurevella](https://github.com/diluxlane/Aurevella-Website-Showcase) | Immersive luxury jewellery website concept. | [Live](https://aurevella-website-zyberlane.vercel.app) | Adapted |
+| [Elora](https://github.com/diluxlane/Elora-Website-Showcase) | Cinematic fine jewellery storefront concept. | [Live](https://elora-website-zyberlane.vercel.app) | Adapted |
+| [Tilfi](https://github.com/diluxlane/Tilfi-Website-Showcase) | Luxury saree storefront concept. | [Live](https://tilfi-website-zyberlane.vercel.app) | Adapted |
+| [Smooch](https://github.com/diluxlane/Smooch-Website-Showcase) | Interactive 3D beauty storefront concept. | [Live](https://smooch-website-zyberlane.vercel.app) | Adapted |
+
+### Cinematic &amp; Cultural Experiences
+
+| Project | Description | Website | Type |
+|---|---|---|---|
+| [Ramayana](https://github.com/diluxlane/Ramayana-Website-Showcase) | Scroll-driven journey through the Ramayana in twelve chapters. | [Live](https://ramayana-website-zyberlane.vercel.app) | Adapted |
+| [Radhimaa](https://github.com/diluxlane/Radhimaa-Website-Showcase) | Cinematic Tamil music concept website. | [Live](https://radhimaa-website-zyberlane.vercel.app) | Concept |
+| [Mamitha Baiju](https://github.com/diluxlane/Mamitha-Baiju-Website-Showcase) | Cinematic scroll-driven portfolio experience. | [Live](https://mamitha-baiju-website-zyberlane.vercel.app) | Presented |
+
+### Unofficial Fan Experiences
+
+| Project | Description | Website | Type |
+|---|---|---|---|
+| [Avengers: Doomsday](https://github.com/diluxlane/Avengers-Doomsday-Website-Showcase) | Cinematic scroll-driven tribute. | [Live](https://avengers-doomsday-website-zyberlane.vercel.app) | Unofficial fan |
+| [Game of Thrones](https://github.com/diluxlane/Game-Of-Thrones-Website-Showcase) | Cinematic scroll-driven tribute. | [Live](https://game-of-thrones-website-zyberlane.vercel.app) | Unofficial fan |
+| [GTA VI](https://github.com/diluxlane/GTA-VI-Website-Showcase) | Cinematic WebGL concept. | [Live](https://gta-vi-website-zyberlane.vercel.app) | Unofficial fan |
+| [One Piece](https://github.com/diluxlane/One-Piece-Website-Showcase) | Cinematic scroll-driven tribute. | [Live](https://one-piece-website-zyberlane.vercel.app) | Unofficial fan |
+| [Baahubali](https://github.com/diluxlane/Baahubali-Website-Showcase) | Four-chapter cinematic concept. | [Live](https://baahubali-website-zyberlane.vercel.app) | Unofficial fan |
+| [OG](https://github.com/diluxlane/OG-Website-Showcase) | Cinematic scroll-driven concept. | [Live](https://og-website-zyberlane.vercel.app) | Unofficial fan |
+
+### Creative Technology &amp; XR
+
+| Project | Description | Website | Type |
+|---|---|---|---|
+| [Zyberlane XR](https://github.com/diluxlane/Zyberlane-XR-Showcase) | Privacy-first browser video player for normal, 180 and 360 degree video. | [Live](https://zyberlane-xr.vercel.app/) | Experiment |
+| [Zyberlane Particle Lab](https://github.com/diluxlane/Zyberlane-Particle-Lab-Showcase) | Interactive particle systems and gesture-driven experiences. | [Live](https://zyberlane-particle-lab.vercel.app) | Experiment |
+| [3D World](https://github.com/diluxlane/3Dworld-Showcase) | Immersive virtual environments and interactive web experiences. | [Live](https://3-dworld-zyberlane.vercel.app) | Experiment |
+
+Fan experiences are unofficial, non-commercial and not affiliated with or endorsed by any rights holder.
+
+---
 
 ## About me
 
