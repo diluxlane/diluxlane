@@ -44,7 +44,7 @@ Approved public showcases. Application source code is maintained privately; each
 | [Offgrid](https://github.com/diluxlane/Offgrid-Website-Showcase) | Interactive fashion and digital wardrobe concept. | [Live](https://offgrid-website-zyberlane.vercel.app) | Concept |
 | [Slowbrew](https://github.com/diluxlane/Slowbrew-Website-Showcase) | Cinematic craft cafe experience. | [Live](https://slowbrew-website-zyberlane.vercel.app) | Adapted |
 | [Wayfarer](https://github.com/diluxlane/Wayfarer-Website-Showcase) | Illustrated, scroll-driven nature journey. | [Live](https://wayfarer-website-zyberlane.vercel.app) | Adapted |
-| [Bentota Resort](https://github.com/diluxlane/Bentota-Resort-Concept-Showcase) | Hospitality website redesign concept. | [Live](https://bentota-resort-concept-zyberlane.vercel.app) | Concept |
+| [Bentota Resort](https://github.com/diluxlane/Bentota-Resort-Website-Showcase) | Hospitality website redesign concept. | [Live](https://bentota-resort-website-zyberlane.vercel.app) | Concept |
 
 ### Luxury &amp; Lifestyle Concepts
 
