@@ -31,7 +31,7 @@ class AnalyticsTests(unittest.TestCase):
             a.validate(self.data)
 
     def test_reference_language_pollution_is_rejected(self):
-        r = next(r for r in self.data['repositories'] if r['name']=='Zyberlane-Design-Library')
+        r = next(r for r in self.data['repositories'] if r['language_excluded'])
         r['languages']={'Python':9999999}
         with self.assertRaises(AssertionError):
             a.validate(self.data)
