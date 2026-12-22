@@ -1,186 +1,10 @@
 {
   "schema": 1,
   "owner": "diluxlane",
-  "generated_at": "2026-11-08T06:12:40+00:00",
-  "from": "2025-11-09",
-  "to": "2026-11-08",
+  "generated_at": "2026-12-22T09:53:03+00:00",
+  "from": "2025-12-23",
+  "to": "2026-12-22",
   "calendar": [
-    {
-      "date": "2025-11-09",
-      "count": 0
-    },
-    {
-      "date": "2025-11-10",
-      "count": 0
-    },
-    {
-      "date": "2025-11-11",
-      "count": 0
-    },
-    {
-      "date": "2025-11-12",
-      "count": 0
-    },
-    {
-      "date": "2025-11-13",
-      "count": 0
-    },
-    {
-      "date": "2025-11-14",
-      "count": 0
-    },
-    {
-      "date": "2025-11-15",
-      "count": 0
-    },
-    {
-      "date": "2025-11-16",
-      "count": 0
-    },
-    {
-      "date": "2025-11-17",
-      "count": 0
-    },
-    {
-      "date": "2025-11-18",
-      "count": 0
-    },
-    {
-      "date": "2025-11-19",
-      "count": 0
-    },
-    {
-      "date": "2025-11-20",
-      "count": 0
-    },
-    {
-      "date": "2025-11-21",
-      "count": 0
-    },
-    {
-      "date": "2025-11-22",
-      "count": 0
-    },
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
-    {
-      "date": "2025-12-07",
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0
-    },
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
     {
       "date": "2025-12-23",
       "count": 0
@@ -911,7 +735,7 @@
     },
     {
       "date": "2026-06-23",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-06-24",
@@ -983,7 +807,7 @@
     },
     {
       "date": "2026-07-11",
-      "count": 10
+      "count": 9
     },
     {
       "date": "2026-07-12",
@@ -1059,7 +883,7 @@
     },
     {
       "date": "2026-07-30",
-      "count": 5
+      "count": 3
     },
     {
       "date": "2026-07-31",
@@ -1115,7 +939,7 @@
     },
     {
       "date": "2026-08-13",
-      "count": 9
+      "count": 8
     },
     {
       "date": "2026-08-14",
@@ -1131,7 +955,7 @@
     },
     {
       "date": "2026-08-17",
-      "count": 3
+      "count": 4
     },
     {
       "date": "2026-08-18",
@@ -1163,7 +987,7 @@
     },
     {
       "date": "2026-08-25",
-      "count": 19
+      "count": 21
     },
     {
       "date": "2026-08-26",
@@ -1359,7 +1183,7 @@
     },
     {
       "date": "2026-10-13",
-      "count": 11
+      "count": 13
     },
     {
       "date": "2026-10-14",
@@ -1371,7 +1195,7 @@
     },
     {
       "date": "2026-10-16",
-      "count": 4
+      "count": 3
     },
     {
       "date": "2026-10-17",
@@ -1395,11 +1219,11 @@
     },
     {
       "date": "2026-10-22",
-      "count": 14
+      "count": 18
     },
     {
       "date": "2026-10-23",
-      "count": 12
+      "count": 11
     },
     {
       "date": "2026-10-24",
@@ -1415,7 +1239,7 @@
     },
     {
       "date": "2026-10-27",
-      "count": 27
+      "count": 48
     },
     {
       "date": "2026-10-28",
@@ -1431,31 +1255,31 @@
     },
     {
       "date": "2026-10-31",
-      "count": 0
+      "count": 5
     },
     {
       "date": "2026-11-01",
-      "count": 3
+      "count": 19
     },
     {
       "date": "2026-11-02",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-11-03",
-      "count": 0
+      "count": 3
     },
     {
       "date": "2026-11-04",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-05",
-      "count": 0
+      "count": 10
     },
     {
       "date": "2026-11-06",
-      "count": 46
+      "count": 49
     },
     {
       "date": "2026-11-07",
@@ -1463,7 +1287,183 @@
     },
     {
       "date": "2026-11-08",
+      "count": 48
+    },
+    {
+      "date": "2026-11-09",
+      "count": 62
+    },
+    {
+      "date": "2026-11-10",
+      "count": 0
+    },
+    {
+      "date": "2026-11-11",
+      "count": 0
+    },
+    {
+      "date": "2026-11-12",
+      "count": 0
+    },
+    {
+      "date": "2026-11-13",
+      "count": 1
+    },
+    {
+      "date": "2026-11-14",
+      "count": 40
+    },
+    {
+      "date": "2026-11-15",
+      "count": 92
+    },
+    {
+      "date": "2026-11-16",
+      "count": 10
+    },
+    {
+      "date": "2026-11-17",
+      "count": 0
+    },
+    {
+      "date": "2026-11-18",
+      "count": 0
+    },
+    {
+      "date": "2026-11-19",
       "count": 5
+    },
+    {
+      "date": "2026-11-20",
+      "count": 5
+    },
+    {
+      "date": "2026-11-21",
+      "count": 0
+    },
+    {
+      "date": "2026-11-22",
+      "count": 0
+    },
+    {
+      "date": "2026-11-23",
+      "count": 0
+    },
+    {
+      "date": "2026-11-24",
+      "count": 11
+    },
+    {
+      "date": "2026-11-25",
+      "count": 68
+    },
+    {
+      "date": "2026-11-26",
+      "count": 89
+    },
+    {
+      "date": "2026-11-27",
+      "count": 101
+    },
+    {
+      "date": "2026-11-28",
+      "count": 167
+    },
+    {
+      "date": "2026-11-29",
+      "count": 105
+    },
+    {
+      "date": "2026-11-30",
+      "count": 118
+    },
+    {
+      "date": "2026-12-01",
+      "count": 4
+    },
+    {
+      "date": "2026-12-02",
+      "count": 174
+    },
+    {
+      "date": "2026-12-03",
+      "count": 270
+    },
+    {
+      "date": "2026-12-04",
+      "count": 117
+    },
+    {
+      "date": "2026-12-05",
+      "count": 110
+    },
+    {
+      "date": "2026-12-06",
+      "count": 19
+    },
+    {
+      "date": "2026-12-07",
+      "count": 151
+    },
+    {
+      "date": "2026-12-08",
+      "count": 27
+    },
+    {
+      "date": "2026-12-09",
+      "count": 83
+    },
+    {
+      "date": "2026-12-10",
+      "count": 515
+    },
+    {
+      "date": "2026-12-11",
+      "count": 263
+    },
+    {
+      "date": "2026-12-12",
+      "count": 68
+    },
+    {
+      "date": "2026-12-13",
+      "count": 50
+    },
+    {
+      "date": "2026-12-14",
+      "count": 313
+    },
+    {
+      "date": "2026-12-15",
+      "count": 235
+    },
+    {
+      "date": "2026-12-16",
+      "count": 44
+    },
+    {
+      "date": "2026-12-17",
+      "count": 86
+    },
+    {
+      "date": "2026-12-18",
+      "count": 56
+    },
+    {
+      "date": "2026-12-19",
+      "count": 68
+    },
+    {
+      "date": "2026-12-20",
+      "count": 10
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "count": 1
     }
   ],
   "calendar_source": "https://github.com/users/diluxlane/contributions",
@@ -1474,191 +1474,1242 @@
   ],
   "repositories": [
     {
-      "name": "Dilux-Lane-Dev-Portfolio",
+      "name": "Aaradhya-Website-Showcase",
       "default_branch": "main",
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 363929,
-        "CSS": 178489,
-        "HTML": 70945
-      },
+      "language": null,
+      "languages": {},
       "language_excluded": false,
       "commits": [
         {
-          "sha": "6e2111a534c1a64a867f268e0330b5fc83675f7c",
-          "date": "2026-10-27"
+          "sha": "b4942615b7dc47c13fcd7cb62f21859761146132",
+          "date": "2026-12-10"
         },
         {
-          "sha": "e66e47cd23c3efd5a1ecba9c557edc563440a135",
-          "date": "2026-10-18"
+          "sha": "cb185ea15d0d0b81530f0dd8fee6fa0333df787c",
+          "date": "2026-12-10"
         },
         {
-          "sha": "6bd16b5f34df4e4880687918f2a2caa048d470ee",
-          "date": "2026-10-16"
+          "sha": "eb72ea01ae9b9a136cc3be3ac0f76ef968bfa094",
+          "date": "2026-12-10"
         },
         {
-          "sha": "ebfcd23417feb4edfc28d665ccae14c632500f79",
-          "date": "2026-10-16"
+          "sha": "995653305746b935c1929110b24155328c4b3481",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "8b8589b322ed8003d001ddb4feca80289382be10",
+          "date": "2026-12-10"
         }
       ],
-      "merged_prs": 1
+      "merged_prs": 0
     },
     {
-      "name": "Dilux-Lane-Portfolio",
+      "name": "Afterform-Website-Showcase",
       "default_branch": "main",
-      "language": "Astro",
-      "languages": {
-        "Astro": 85405,
-        "JavaScript": 16475,
-        "CSS": 15075,
-        "TypeScript": 1588
-      },
+      "language": null,
+      "languages": {},
       "language_excluded": false,
       "commits": [
         {
-          "sha": "1e1a0a72b9327794b1d2f6283f620da0fafc5cad",
-          "date": "2026-11-01"
+          "sha": "a10af6fd41d16ed0643e49ec782df2e94eb465df",
+          "date": "2026-12-10"
         },
         {
-          "sha": "7dcbe5b38d5807b5e079347b8181966c03230fac",
-          "date": "2026-11-01"
+          "sha": "87817b6d1b0362372dbf5bac8d2b1117ee549ddb",
+          "date": "2026-12-10"
         },
         {
-          "sha": "fcc88c6e299d1094351f845879721f750abed8c9",
-          "date": "2026-10-27"
+          "sha": "064cf1ddb413748a54567a8314a7bf4ad06366a1",
+          "date": "2026-12-10"
         },
         {
-          "sha": "704ad91d14b8988ae5b0629a0cccdb352ef66c9f",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "c664657727fae6d04259830b713b1e6ba4e070ab",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "df557f68d1e645f3ff71ca6933ef0ed0f4d7011f",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "c509ed2cffeff0fcb45d4b46ddf9ff572851434d",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "ed576d53323016818dd7fcf0403716328e1c5a1e",
-          "date": "2026-08-02"
-        },
-        {
-          "sha": "dde0ebe262365a6539fbc6cd01ea62422f4768d2",
-          "date": "2026-07-30"
+          "sha": "7d5df26160323591891408843ba909f4e97382b3",
+          "date": "2026-12-10"
         }
       ],
-      "merged_prs": 1
+      "merged_prs": 0
     },
     {
-      "name": "Dilux-Lane-Profile",
+      "name": "AgentAI-Website-Showcase",
       "default_branch": "main",
-      "language": "JavaScript",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "9eb5c10fdc787e13a114b7ae3d8a3cfe27b4d75a",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Air-Type-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "40c8431efe3411f6cce097f289572b5e2a2ae94b",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "46174651720dd2bdb2658a30b13dbcd3a70e1ec4",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "d39e560883d9cbf36f57da3b867dbcba9a0645ea",
+          "date": "2026-12-03"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Allu-Arjun-Beyond-The-Frame-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "57e0f19699d228e95a1c7720a67cac69dcde1722",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "4b109cfb504a150406db8e4ac97f17ffe2eb2ee1",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "29e5903bfa30577ef3f61db4ca9e5964fb6b0ee0",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "c521454a917e89736c0bbaaa6758c8cf83420c7d",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Alterra-Highlands-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "abc8329ef9e3d68304f2e09c532eb07145114c8d",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "a607af7234ba32b6e8982dfde863097ae6c0064f",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "23e542316c92753d981f14e411464261d4561d56",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "7076210778c30fe8ef0806372df77492b287ae88",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Ananya-Karthik-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "a9e5546170497776c1244255a9569c19e423e639",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "d31f3d2a1ef01218f059674cab68ae7b7bf13f0d",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "2f7dba828592aa7e56518d1687ee7c62127a7e83",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "e3a9162b4e7479d0fc8034012c87943732fdf2a0",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Apeel-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "f8f3928a415eacb9fc11d57d7bff9606a61de35b",
+          "date": "2026-12-17"
+        },
+        {
+          "sha": "eae10d9458033c2484f5c69d7e50fc39971688fd",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Aurevella-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "02d63641df0b055ab18f79e48f2863b125677a2a",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "8d5e6ab46c14703bdacb43a1f955f7da1d51419f",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "72ca2a2ba13ee974dd9d86259857d74035c9c8ed",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "092e6151455562d34b1ac55dbbcbe09b0310e433",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "ded0a414720e0549891f7b524f6094841ed4bc37",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Avengers-Doomsday-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "315498bc89834c6f56067088dc82d865be2c66ff",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "614ac8bfbdb6a9eb442fc66d640be6cca0baae79",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "f2796f69586e1ac4994abfa090cd49deff379424",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "8a8b0deee6155f0679afbbc4832a57493d907e60",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "21323d22771338d8ae8da6c5e795ef6dd9bc931a",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "81ba00bf4e95be18034aa12757312a604870af63",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Baahubali-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "5237a919f0a7382040874b7e6e76f4fa9ba26998",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "d7a6cfabd1900c045851856f59725ba17752416b",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "78e8716ad871990e1ce62d88cb99eb98cd645377",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "4112fcae33d84a3d9dff17991d84d2b90d357436",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "006f3a08d63046aab4060004c852c08223f1a0ba",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "a68f7f84cd65a95935126913b67fdd73ab63f6a6",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "64b725a3684bef48d14c1cf0ed72f81a7c19550c",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Bentota-Resort-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "dd5d55bded2613212e28109a4ccd04858ec88a9f",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "a2a1542615febd79a7ee348255b8b554d247bc98",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "89c4a5592ba12c7b8590c3b689ed576621e50b65",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "0ea3e22b0d37d38f45478473564768a0301d7373",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "956d81197fd11a47cf6ee6ee7c5bbb20a5e81464",
+          "date": "2026-11-30"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Bloomframe-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "53c94468ed2748488869fe74f5b3e6e067b6b956",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "9503085d0881a597dfcab8fa4d41c6892c5e117c",
+          "date": "2026-12-02"
+        },
+        {
+          "sha": "a5852684d2ba50c1712ce0963793d6ca073ea5c8",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "c1f4871a151645b7898c60c904d7323011cf14fa",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "21e7f47a26106140d6463f4438998cb904a44148",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "263698bf63c608ca583af636e720fdecaea0cf6a",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "CA-Film-Creatives-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "3a074259b046cc7b04e6350be3012a0a6f2ac299",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "3b86fbfa5ccca440e74145700f87a99cc40d0fab",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "430ac89979f96e155bacd9b9ce7e048a21acd128",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "9bcd3273014fbbba37742a36128b7db04010b3fe",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "8683263edbc5d36b8af4349c175c144c073e4722",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "6d71edfc40a21d6b09b4ee0e4be0e3ecb638bb43",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "COPPOLA-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "080991c3d1566bcb85b0623a46ad12f980d4803d",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Aperture-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "06d3021352794876b2bcc27867f38ea745ad1cd7",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Cinematic-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "64d01e0191d3256f6ebe7c46e857742790e942d2",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "8eba9569aa5371f37b28ce1f8a3a6dc15bf91467",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "3cc23f14d9d146b21fc4fa147fa89976d5fff1b4",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "a439c10ae5e7a91a7ef2519e0c6964292bb4709f",
+          "date": "2026-12-07"
+        },
+        {
+          "sha": "c2a29728277c07859464df6d47c7267b803428e9",
+          "date": "2026-12-07"
+        },
+        {
+          "sha": "45476da7d022f7aa5dc113e4b17c71be6845ab60",
+          "date": "2026-12-07"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Cinematic-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "f69b2a748084d7552ff7e947d7a34f8c1351709a",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "49519536f5e624d49d9151c206efaab0dcb47ff7",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "fbe1d97d2d0cf3957b0a8c4aef81ea97bd50127f",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "5ec1d723f92966c0ea4452cd87a93c4325c01822",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Creative-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "60247b051f7e4e526d8da23065700a42bae7a0cb",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "3be3775a04c2a711164c85555c9c9946ef87a56a",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "a0af7fe6b2fe03e32971e293521440ee2fc1b294",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "dc7d9963094351de0f3bf4985367c8ad2996ad87",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "7401329bfbf82809d1331c4916fd5f2caf04ff7f",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "fe7a4f1b7f9bcf218da4d03bfa6fcc4c87d40c1c",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "80a0a1e7723a39993209ba3d534492c96f7d6f77",
+          "date": "2026-12-03"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Creative-Portfolio-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "8b695bde078d92abc6a508e448b0a28f8446ca9f",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "3890a1385f6383d2a93586c579e22044f4e9bfd4",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "75de7207f9f6de2475aed3648f6ae8780602db3c",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "fe45542c5b5087b7af0b6b8b3a29f162a1432f7d",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Editorial-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "a862dec0cc1139548d680e8a30150cdf95b452ab",
+          "date": "2026-12-13"
+        },
+        {
+          "sha": "22ffb7e9808ee9ea34fd9ea9261e2c73a89545b2",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "24b5f44870cee57e334c67822e5d5f32d9984b38",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "e1ecd0deb9a7b1c3dcb54a6070f62c0f2def54dd",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "986764bba8e03b8e4c03ddb06b78d877c3056d94",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "57ced11468e1be988a5fc4c2fe83be6d8282c91b",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "421f47605a7190ef8a0c059a54c9a18008552c6f",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "a10b7b0713d3a6ff185bf52a316c25afbe770f6f",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "048764d443a440e2902b0413e196109437bc3438",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "57ed42a1cc5e68e3d434dc8e1e21d443ddd53255",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "7bfdee83e5dcca2496ab0f622e142f8c0136a354",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "615b6839ea83a90da065823c75da335216b0632c",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "c1a0bb42f0408874d669d0102cb4b7c9c33149d5",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "90d75261bae5bc67daab7ea04214137fe4b8f2f6",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "35ef5bdbae16d92096a074c721cef3476850ec7d",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Freefall-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "3c79e59f36e03f2cda86e7bd1525d074035f5cc3",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "0abfc7fe232501c9d152b16051e6c962235918ad",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "c51412b28320bdaaf9f54b0845b1fad4f8f4edbc",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "1adbd9a16dc84b40b91619da9adc798c75ad670f",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "3eb0a47b2d2f54463be92d66c9014bd689daf259",
+          "date": "2026-11-30"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Halftone-Showcase",
+      "default_branch": "main",
+      "language": "HTML",
       "languages": {
-        "JavaScript": 30049,
-        "CSS": 13284,
-        "HTML": 4155
+        "HTML": 23998,
+        "CSS": 18766,
+        "JavaScript": 11999
       },
       "language_excluded": false,
       "commits": [
         {
-          "sha": "bf47f900951d7f1d0cfd262eaf0427e184e74d9e",
-          "date": "2026-11-08"
+          "sha": "8154523127711ff380da38ee3258b2389f8c8e33",
+          "date": "2026-12-14"
         },
         {
-          "sha": "e6388444a6860473ad9f96d97cbd00f33086f130",
-          "date": "2026-11-08"
+          "sha": "dd1ee689135a925aa4d75a901c53d7f590f940f3",
+          "date": "2026-12-14"
         },
         {
-          "sha": "299508936ccec482c0651efcb537d52302bc9b2c",
-          "date": "2026-11-08"
+          "sha": "45a4a8a3dd8bb9a41e04aad7efd3898230ff10ed",
+          "date": "2026-12-14"
         },
         {
-          "sha": "fd3e4336a8dfca840f2e5592441405609c03984f",
-          "date": "2026-11-08"
+          "sha": "ddff731fa53572e7fdcfd037bd7f30abf3148352",
+          "date": "2026-12-14"
         },
         {
-          "sha": "2f100bdb3dbef39fb86c441786e568c2264e9f1f",
-          "date": "2026-11-08"
+          "sha": "9e1af3e50dd81fcdb11de9ada9eecca13a3c5362",
+          "date": "2026-12-14"
         },
         {
-          "sha": "a02eb57682053f78c038485e74ad2c4308a4664b",
-          "date": "2026-11-07"
+          "sha": "d9031190c3dca7b25f7f149b7e99d91de2f8dc2b",
+          "date": "2026-12-14"
         },
         {
-          "sha": "d60717ecffd8de7127cc11ebf883fb226e7ef965",
-          "date": "2026-11-07"
+          "sha": "3758e0541f0271513c28fd6fd679d60c452314f2",
+          "date": "2026-12-14"
         },
         {
-          "sha": "85d06ffe87f5aae122286caad650ff77f3691278",
-          "date": "2026-11-07"
+          "sha": "d1742bcf5c2f6c60251c89e4adfc855de1366cfa",
+          "date": "2026-12-14"
         },
         {
-          "sha": "d47fc797b524aa5b86fc1ec2ce87247859d16126",
-          "date": "2026-11-07"
+          "sha": "52b52e9ea3635936170d663cc3e1ae4ca2b9ffa8",
+          "date": "2026-12-14"
         },
         {
-          "sha": "693a5061200d2297cfcde97c8a1f72f842e0ebf1",
-          "date": "2026-11-07"
+          "sha": "e4e9ef88243461ac4ae76b9e506292c5599f1398",
+          "date": "2026-12-14"
         },
         {
-          "sha": "9da8891336abd767e937e1c4203590491f12e7d7",
-          "date": "2026-11-07"
+          "sha": "79c2e5d32742127eb9262ae2c3f94c5871f1bfca",
+          "date": "2026-12-14"
         },
         {
-          "sha": "dcfbb5efc08ac2e396bc5dfde91f5ad8c97b2575",
-          "date": "2026-11-07"
+          "sha": "8cd946de7fe3716b32653fb23133f5d27e692ba0",
+          "date": "2026-12-14"
         },
         {
-          "sha": "0f3c8975ccd650bd9158d7553f5dd1767a5dadcc",
-          "date": "2026-11-07"
+          "sha": "4bb2537487d8011077620f24401ef22c5b357cb9",
+          "date": "2026-12-14"
         },
         {
-          "sha": "e3eff60fc4305c3e449eac104558186b2382c71d",
-          "date": "2026-11-07"
+          "sha": "0cc220f3b49b87bd66ab82ad553bc75121506a9e",
+          "date": "2026-12-14"
         },
         {
-          "sha": "d9920dcfa78eba4f8028ad488b6a6d72c93fe99a",
-          "date": "2026-11-07"
+          "sha": "f5b62f7dcde674ef7007b57a51980df637e3755b",
+          "date": "2026-12-14"
         },
         {
-          "sha": "3676dc3f90c603a69c43838a9c5250e2e99d5648",
-          "date": "2026-11-07"
+          "sha": "2312f1c695df3d2d41073409098cad2317580b60",
+          "date": "2026-12-14"
         },
         {
-          "sha": "8603a4d289957871d6b82a0ab86d58dbbb997176",
-          "date": "2026-11-07"
+          "sha": "8dd784f9c9527a6c77cc92e7ff0d18e8ca747119",
+          "date": "2026-12-14"
         },
         {
-          "sha": "ab34200853defa65b87090feab9a936d5e321154",
-          "date": "2026-11-07"
+          "sha": "c08f1fb9a65018bc50e588349d2ac71c54e8844f",
+          "date": "2026-12-14"
         },
         {
-          "sha": "fb92c0170de7da4fcef428f00c532e1f3ba3f54b",
-          "date": "2026-11-07"
+          "sha": "19adb68b79702ecd68d41c0877afbd3e10d49794",
+          "date": "2026-12-14"
         },
         {
-          "sha": "86e27df948f0d62670e1fbefa94289244031dbcc",
-          "date": "2026-11-07"
+          "sha": "5c787c05ba020eed96f7802669ff11c088687f91",
+          "date": "2026-12-14"
         },
         {
-          "sha": "50dce52c39f48c19a1d02db3fc006aa829bef1bf",
-          "date": "2026-11-06"
+          "sha": "4545e1104aa1181bdd3df6e85001094d7b2b0226",
+          "date": "2026-12-14"
         },
         {
-          "sha": "6b80156d4a23f4f8ff1706a274f81a77ea18cbba",
-          "date": "2026-11-06"
+          "sha": "0cf4548c691abe4a0e74040d1ebbd6e180677807",
+          "date": "2026-12-14"
         },
         {
-          "sha": "efef67091bce8638efa7ec62a620b846ea871afb",
-          "date": "2026-11-06"
+          "sha": "abdd570b2e81c5e0d48d835fa82984670b202b21",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "fc71ea02c39433436170ca10d3e6a7dca97a2947",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "59f860c1b3cdaf4fbe189e6ee8f30d5d97ff410c",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "1f117058155ba0519111e5af459a47dce508452d",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "8917cc9cf2db35c6ca9586effc220fe98a1623fe",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "c563a071e5b6b3254ab126279ea7cd720d3ef2c9",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "395a061ded5abdff194943e08bacb30866b99795",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "14b2c7632fdbeff51ced5c4ab5d45aca4db6fe82",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "d79d9f2c244e560fcf4d415c2df8afb4983bf27c",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "e0ce153034d05203817609b9073cea8a7ea33cda",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "ea4f48e1dcfb4e2a9ccc1c4ff4dca0f2db3c2396",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "dcf88d41ca218244bf822578d1925d3c9c6c9e15",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "87851e67faec2b7124e1353dee5e682295fca43c",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "bcfd23f1cdc5cbe096234032c4d59324ad176159",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "eb5f0a369495fea2cc9eb299861b2fa96c678006",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "c18d480820cf060486bb59f020b7baf4706be4f1",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "8d8b05c78770936edfac55125e555a3a5b3c41b8",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "1ce1a9c236c57e5aeb0569def4750397af04530c",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "44eac297ae914a475748c9b0f337db6447c61738",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "f76bb6213ad69fbae9440307d2d6e7f4d4d3aca2",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "dd7c4ae28a6f2502847ba2f5cb2b46092f2f5d32",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "b785f7fd1413f93307527f290376c6b145118a81",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "10dbb456a243f46b05573d23167fff590b80d586",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "820df9d638b933c3c367c5ee1c1baf759ff492c9",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "9373266a4b1da59313e272cc9c8f155b3832ee44",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "e1cb7ac58de7cda6d25df7b11607b72645e2a24e",
+          "date": "2026-12-03"
         }
       ],
-      "merged_prs": 1
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Industrial-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "5791c7021a2743b7e0f75290418e2a29a5d9a642",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "fee33d4558ff15db8ef2c0e345400df65d53d3c8",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "78b0b9664741eb24bf68b74106a46e45122a35ef",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "71773bc2e7cd5dbe8e5094b9cac43faf5d0522b8",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "0c4affd0aa62307ee131a5e6ba2551289ca0ba4a",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "6899f8117b0107b1e87a699194d8072accebacbe",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "4aabbb5997c105c83351c637ead897003bec83c9",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "92218cd60ccdd9ed3cd620d1960b3b266200f6b6",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Interactive-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "3b680c464137445d3b42b5d91630ccbf408524df",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "6affdb792951b52b93211e3eb171df73cabb77ff",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "810bb2525d9ddc3a99a44a2b505e657b10347a53",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "485ca18ded7690df19a7bf7ddf9aaba0eccc04f9",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Kinetic-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "281eb1a6f7195a7661834368603e155920980699",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "4601bb080e11660f4c3f51b9f8894081ad1bec54",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "670efa5e4dd49cf0814093111bc15ffda6b41573",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "8a93b1811689883d0cc46856b32532a19f8c6608",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Magnetic-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "c9f3b328f4cbeb95c0225491ea27bc26e2d3a546",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "af55f1bd07fdcb05b8f12c36fa6062d81a897bbe",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "581c96cf32eb720c110823e5044f3379cf0bf239",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "727116ecfa19f12b7d64a308005b88a66f4290f2",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Motion-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "81abe0aa05e5ddc315c8b1c13f3d718592406296",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "7d5fbd7a2bea18942a6aa6e983883e8871a7a769",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "5d5b47464399482cb52220b68c71dbcf510fc991",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "bcee5c56477484031a1b923c24c1aecd3f625ac7",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "da4fb01e1ba4bf86155744b70a046c0329cff7a8",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "831d706c26947bc30c8bc482081c48730e1cba11",
+          "date": "2026-11-30"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Orbit-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "7c4c1bf8ce2c8c19b0e037b845a68fd94ef10664",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "14a81fc5e69cb6ad1d91bf5bb2d6a9769b809600",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "e84763683467421737adb98b6860ce9c7acff810",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "e9f2c5a4b21a92f80e95565f6eb4d01517c064dc",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "2d2427399fe87f07714756a0c5d8e20eb62f075b",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "645b2a337321780cd1f436ae611190cd1d42375c",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "02e7e1639f939885cabbc80fc417e535a0624b2a",
+          "date": "2026-12-04"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Scene-Stack-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "a6d6bcceca53fa3958831f603bbbc2d468a62d88",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "7fedead58772ac2e7ffe3152019b4cd73ebb0889",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "3722f0ad75ec50266f1e50301f73cbcfeb32b9e0",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "f9bc0d40c181aa65fbe19035aee4004a723e04de",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Starred-Repositories",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "b77de2fc47936033dfcf2cac1df1badbaccdca20",
+          "date": "2026-12-17"
+        },
+        {
+          "sha": "efd50ac844a9369fe73fec478c31b816b845dc15",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "cc402c0571f7a689f42c4ecc6233fd324ca82c7e",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "fa868eb52474bcc28b7f8c31d5dfc09699925624",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "6962c029e56551a92116869c62ef4935117a77c1",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "c49d7bc8a0d0014e418f90a0987d0b6c9394b606",
+          "date": "2026-12-09"
+        },
+        {
+          "sha": "0954030f6795bd30785eb5cff7df0afda7058227",
+          "date": "2026-12-07"
+        },
+        {
+          "sha": "46ad670357357e5b456c2168224d787099d5aac0",
+          "date": "2026-12-07"
+        },
+        {
+          "sha": "f7f967ed8dee294a50f7fd04a9881848df9c9d07",
+          "date": "2026-12-07"
+        },
+        {
+          "sha": "6e876f8d7a9f7d208b586becfe2e36bf9f4c118c",
+          "date": "2026-12-07"
+        },
+        {
+          "sha": "3bf918acf5dd70bfe2201bc5f3f9a5e5ac1f4e24",
+          "date": "2026-12-07"
+        },
+        {
+          "sha": "1948b18439f71e2ab9224f1708a1a33425d3262c",
+          "date": "2026-12-07"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Systems-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "18d2a7b366bcf7734777d9f789b49d081f281cb7",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "85a96ad835d7df9f94ac4699019b66d00f37c6dc",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "0035f5a5b7560e8f1300a5a18478ce5a704a9390",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "10936a6085390107cb22137a2d9bf16216e45e9f",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "1f9b8db88d811e5992bcb55ea1d3c74846381ad7",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "43b0250b85356cdec3ca4ab1e0ce09446aaf0f30",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "46c54b74b45a2a009445bb121f1bcef7a0736686",
+          "date": "2026-11-30"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Verdant-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "13904fc1b8195acd11d41a0f4e8997a867c1b65b",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "239b7b496a855f7f55b7fb859b70dd635f7804a0",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "fc164e458421b7fb7598833eea6e90344996ac86",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "8edca3215cbd3dc40dec7c273ee2e63a1253a60a",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "844b4aad24626a83cf43749120c4d137eb8a29d3",
+          "date": "2026-12-03"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Lane-Working-Desk-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "0850a405fbb4a5a47c1ab833abfdbf42ad61bc13",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "e881dcc6b1228967effe36ef96880f6604b44160",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "5e1f89ce70a6805cd512310e5623f26de68ff2b7",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "1b971e3e210263bc9e8232b99ad7c1baf8a456e5",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Dilux-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "3cd40119e6e644ceab77e124e32f13a04779d9f2",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "35c5c2b51b57e7775c4a1ce33b9ff54866d38eb9",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "13a0a6c5f0aaff9947b7d589a9c6051cc8fda471",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
     },
     {
       "name": "diluxlane",
@@ -1667,6 +2718,158 @@
       "languages": {},
       "language_excluded": true,
       "commits": [
+        {
+          "sha": "6cde7e6cf4d96b506cce605f1284c11eae0bfc29",
+          "date": "2026-12-22"
+        },
+        {
+          "sha": "cb3a629ec658abcfe7f66c3ff9527e84af559d1f",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "1231de244bf28b97595f3997352ac4488ac5fdcc",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "c30144e92e364b443f1c37fef27e986c26d98cd0",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "f5db0157986714e9760f83667706751f1be71a93",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "34ee52a7f51c51ddac024f028835d923365f66f4",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "c25061993a1ae492135d4d6df044188eeb0747cd",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "8376880b2751d1d2b93b9c9ca52a18e0e89864f0",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "0445e5a99fc5b4b17a330405b2fd585d49e3356e",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "b440b8922fb19f188409e81d7b42099d4ef7062e",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "a792a09a55f25e370261cbad35b4d2de9b6e9847",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "cfb504a2554a8ad2859c004ba9c8ee51c5756e87",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "6a6cc3a6c2df9dbaddd3952d41714506339c86cb",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "091272b27ea5456fd03a363ec8ee4a55cabee51f",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "5861c78db973ed5959d68a35ead5009637d0a53e",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "44fd9edf7b392414310759301cb670d0bfc3517c",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "d27435b8e7c7cce4dbc03ca87c98a05341259f3b",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "fd7ac351ea73c55dcdebf1f35a36d4ebaadd26e2",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "9044f49f2ab9870562e694da63c6614b8984b793",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "de2b3d16ba35ef330dc0ce77db0641aa6eee446f",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "94fa70779c12fbda67969b82df89a622e62cb5e5",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "d03e7132e8826c9682937ca1beb93946dc6bc194",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "e1778e56641766f020e634daafd9b0924d7e226e",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "4cbbd3d358b0b64c650f36fbe9ae917c1cb9f862",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "b81dd9746d9289d98a6e2f9cf46650f726f34c45",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "975057336fd71685ce268dbd239aecd6f034af8c",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "bd29e8c2135d948999a09153eab552ee19c37619",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "43b6c5de090d094ad85b212f61456502569350bc",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "2420be90de183b8023a043893ab573413336b16a",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "e98810cfa826df3ab1fd63233bbadb5896db8bea",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "6e07bbb6c6b877bb01276c8958495e66ebdd7b24",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "7d3e9a6b5950a1168453eb42b689210af7e03851",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "ca2b1a3395e6decdc786dc062df589979bc75049",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "bcb091a05e4b2629c0e229918437a4ec34c1d757",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "8c59253ba3aab21b2c01658283566293468d0e21",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "09e786c7277dd28fe93322de0e00d7d4dc9e67e6",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "fc759b54b4fd166cb2ef885ca12745fc5bffc39b",
+          "date": "2026-11-26"
+        },
+        {
+          "sha": "09c9fb26ce11daf8d1737acafae6c5ce2edf7e35",
+          "date": "2026-11-26"
+        },
         {
           "sha": "e3d617ad911c1cd5b674ea097faae9a48eb43469",
           "date": "2026-11-07"
@@ -1888,1424 +3091,2062 @@
           "date": "2026-07-11"
         }
       ],
-      "merged_prs": 5
+      "merged_prs": 8
     },
     {
-      "name": "Divine-Tattoo-Website",
+      "name": "Divine-Tattoo-Website-Showcase",
       "default_branch": "main",
-      "language": "CSS",
-      "languages": {
-        "CSS": 45420,
-        "JavaScript": 43332,
-        "HTML": 28632,
-        "PLpgSQL": 2711,
-        "TypeScript": 1250
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "8fd93867d022942c3d0ca4dca735a922e4df89c6",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "8a6478a5694ca470e6df86a897e5134c89c7e0bd",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "afbe9beac6d103ee61d2178fc89872c05cca1780",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "0afad4f44916c5c0f13ea0c9bebccb2aecffbdb1",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "692f7f9d544deff729c05f5d004a7ef09ddb45de",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "95eccae8f618f8f2c16ee208712b5ceb21ad0ffa",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "3d7d05b673f6e9b89b1c7c8246afee35b7bf3a92",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "d0e70c138147dd0d6e672083ad0e48cf62614906",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "d6630071965350c77c419b2dc6d3509a8b4dff27",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "373f5bf3657ab4af4530339a1b344ec96b8cb8cc",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "e4570258c5951dc03efa107882f6c54ad9841c51",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "23cfab3926706a09271f8394976d4e5e16d6e437",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "4488ea3f43490a7ed944decfa64a665df29c5694",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "beca31355bb96bbdb42071f2008a0e90c4bf992e",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "36f56f8c80d395187483b2190b7f6d32253d264d",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "c1d16f1edc54773861565f814ff17445063baf1b",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "08add2eea361b33a9a7c03bae2477a9df48b2218",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "7c46e87ef990718c831771c7f121a68206745d66",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "69c54cbcf5d7bc8bc1ca464c10a0ba99e832680f",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "ef102b4514c21eef4821cbfe95fec2751761cd54",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "72283f897dbce90575cec5e509fa8480880ac8ac",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "42782858022b23308f9995b465e05945dc1ffd89",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "77b25b67d50df021df56fd444e99e1e4cc42747c",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "da9025872f51a5f892eaded360400052f79504b2",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "aa2859b0315fb1492c57c17dc1a91fde3995d29f",
-          "date": "2026-10-30"
-        },
-        {
-          "sha": "999ad4a69edc974e509ff6d73917fb1b29317e38",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "80c2badf4c933903bd844b664d07cae683941a60",
-          "date": "2026-10-11"
-        },
-        {
-          "sha": "ee708bec4152d6cead2333e7f309a0999f385775",
-          "date": "2026-10-11"
-        },
-        {
-          "sha": "8b1d447e00fcd064213b67ec032b4302bcbb5145",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "f371616c64e0e10352ef068b4f339e85793a4fdd",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "2265bc55c7f2de2e768c7e937a601bc630e08b0c",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "34bca95297bc57456f9e3a74d9f1929154d39c26",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "669f1877b97a2b0bce6a6e3e59bbf92694b11fbc",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "d6175c609b89d42d43155eaceabca3a92b125582",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "687b2c578416b7e355afa090f22cd82bff10ffcf",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "3d64297b37be8e924eeda00025222daf8c503536",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "661296aeeb4e9bb2030d1c5b7f67e839c7552212",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "e68a0fd3f0d5c99a79df7f4f2006327a6e4e4bc0",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "abb9237c3475f978610f7ac5d144ad31b940b766",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "0b158c420a4c5ec1bc442efb831e10c1598188f1",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "e3a7f12aa7049910178a7f39e1d0d99073e0fe59",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "bc44ee47414b2b4242d7cfdae54cf2f8f1329784",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "a748b78e3343f5a9ca68fc73047f6b866d3fdaa8",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "e2cce78c482205165d1e1fc92fdab843b29e5c82",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "57646a0020935d5a261ac4839a2dd389de2d5a31",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "2a2ea57a7f556422dc08a91b4d8d6edb2c7e0f4d",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "50fb9b6d02026020d73f0a32d9aa8f34b2fe2622",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "0544e78777e9624dee1ea839571abb8a69e7a035",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "98891f512281d85c3ca070aefdc257d8447a8cd3",
-          "date": "2026-08-25"
-        },
-        {
-          "sha": "1f593e970fde768e47dc113e4534e0ff735e972f",
-          "date": "2026-08-24"
-        },
-        {
-          "sha": "9b268b8947cf3e9eaa65dbb7a8d9faf1f9329e36",
-          "date": "2026-08-24"
-        },
-        {
-          "sha": "683bf12f3fc6cee00a6c43ca94317839625040df",
-          "date": "2026-08-24"
-        },
-        {
-          "sha": "22b471baed4f412223cc0bcb9cd35c2ff08809ff",
-          "date": "2026-08-24"
-        },
-        {
-          "sha": "90a962cd6eea637d53f4d12cdfb3fc576cea0973",
-          "date": "2026-08-24"
-        },
-        {
-          "sha": "980e64385800bf9cc2d4742c80eb8ebf07d0937a",
-          "date": "2026-08-24"
-        },
-        {
-          "sha": "a5d179d3bbabf2ce1fd2016620c9288ec9f3393f",
-          "date": "2026-08-24"
-        },
-        {
-          "sha": "99e0c0a5f1f6742604b4e397ee3b9ef4682052c4",
-          "date": "2026-08-22"
-        },
-        {
-          "sha": "19230751a5129b97fdb4707cb8a67107a9787658",
-          "date": "2026-08-22"
-        },
-        {
-          "sha": "a59e44ea148ce904732d865cd53906b7de94194b",
-          "date": "2026-08-22"
-        },
-        {
-          "sha": "4bb9d3e85edb91dfaced744f018bd239a616835a",
-          "date": "2026-08-22"
-        },
-        {
-          "sha": "5d98a75dd60e9bbbc09405ee9b7088b96347dbdd",
-          "date": "2026-08-22"
-        },
-        {
-          "sha": "61190a0c9cb1bafae0683ed981fe771d2c92ad71",
-          "date": "2026-08-22"
-        },
-        {
-          "sha": "6282fb06c5d1a36625af1fd862220b571cb54d7f",
-          "date": "2026-08-22"
-        },
-        {
-          "sha": "f31fa45f642ef801db746e3e0d2300c825ca0d25",
-          "date": "2026-08-22"
-        },
-        {
-          "sha": "c3a5f73d4953a41fb6c559199162b7c626fe682f",
-          "date": "2026-08-19"
-        },
-        {
-          "sha": "2be1c21d2789ef07f4a602a78b9abb6b87eef7f1",
-          "date": "2026-08-19"
-        },
-        {
-          "sha": "340e8ef442232a76df9468b3365ec4bb177bd1b5",
-          "date": "2026-08-19"
-        },
-        {
-          "sha": "dc24f3c6117a02849227ecbecabcacfebfdf352c",
-          "date": "2026-08-19"
-        },
-        {
-          "sha": "3c3f32792cb3770d3af1c17b2c0a90c324b3e9d5",
-          "date": "2026-08-19"
-        },
-        {
-          "sha": "c8a64076bce790527ed15c2213e0e9076e910110",
-          "date": "2026-08-19"
-        },
-        {
-          "sha": "c45353958f7ac7da2403c3adaeec12c40e020745",
-          "date": "2026-08-19"
-        },
-        {
-          "sha": "7399b7dbfbec6577645fe0f9ddd51092b725f96d",
-          "date": "2026-08-19"
-        },
-        {
-          "sha": "b8501187d6e21836b7e89ca0ffd75e932347c9ef",
-          "date": "2026-08-19"
-        },
-        {
-          "sha": "aa3494a1bf2571d8ac468010192d69ecd32caa7e",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "e71af93c9b32ee40569d319ef860c790b76eecb1",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "28badb49aa495ea60ff620a1dc736d7da77d97f9",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "691bcebcacaff3486cfa7859297c2460f4c2b333",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "9fe0ddaf69eee179b43fc381a9a040dbc4dbc6f1",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "b2abce5a1ba7974b13ff1ace969b404404e1fa3c",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "d09de86ad5d8baf421f7182499d80b34a3a0ce75",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "e42bf19c67d4cf91e409deaa49d61ce59acc4998",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "12590365d789f3fe2eec8f8bc8b1e4808912d8e8",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "592557e8719385c0e590f8a4945b504e1f5105fd",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "6100b80efb917d63d423544add23bd9a6f58f29e",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "3fa87aa3d9e65413f60860a2f2ad87f049ee4644",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "da235b743e0ceaceb28fadad40d4048f63d62e5c",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "6adf8ba83afb3e654ba58fd745e29b4ee53f7749",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "cd6ea89e13296332e1a56c1c9bbff841ba2a69cd",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "8595b5448cb6f0254e4cac764016e1eeea73f34a",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "2fedd0b18cb102d15c9d6416e7d778e2c76b3632",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "4552c79c4418a0416d505e3970678bc6fa1f399b",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "c54c2ff1b0ca15f0b77f7d7c3ae2de0018f6731b",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "057b564536624c1af299a9438e0c5d9f99bc8833",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "2c38eb4273b909fba5becd9149965a3701b99f5a",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "5e28a206568d6ed334b3ad88d94bdac4f267bd58",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "a77dfd6cd4e1ddc677f23ecbee7c24486d434076",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "3497783c97c332fd491c2be2bc2413490aa82382",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "4fc46f79c4deb20763b34046f5f4bd5a9b53ed02",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "8d96ef353e11c5f4abd4f2dd3be141df3613852f",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "fe073a376eefadda8fa9fe3252a56493541ca47a",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "b5a19f52e83fca34efc961ffbd33f494c7958e43",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "de431bae77e6090500a5ca3a0c0f7701b60fbc18",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "261f902cc2251500aea34910a210d5b251805be5",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "f407ff8a0d8fa0e6aecfce5598893bf0ebb3429d",
-          "date": "2026-08-18"
-        },
-        {
-          "sha": "6c87a16d4ba4f5f100cb53031f55b553a30ec86e",
-          "date": "2026-08-17"
-        },
-        {
-          "sha": "10ba62fe431c4a165a38c4302bb990493bafc211",
-          "date": "2026-08-17"
-        },
-        {
-          "sha": "bc15d54c9c170520e4d74fe5a42cbb00b33832ba",
-          "date": "2026-08-17"
-        },
-        {
-          "sha": "92b1d1386a3d52265cae635da37779cf112bd329",
-          "date": "2026-08-17"
-        },
-        {
-          "sha": "6e3d4728af2be5f20e1a271a66a000403e80ce6e",
-          "date": "2026-08-16"
-        },
-        {
-          "sha": "ebe3ce2c96bec0d2bbc2e0fea176003ea100f2c2",
-          "date": "2026-08-16"
-        },
-        {
-          "sha": "617a8a99f4a5cf5799e85fff174606950df54127",
-          "date": "2026-08-16"
-        },
-        {
-          "sha": "11fe3c09e54a362a99a4e4830bc75f12be10df22",
-          "date": "2026-08-16"
-        },
-        {
-          "sha": "712392943ecc2f8196c8b9437b016151321c99c1",
-          "date": "2026-08-16"
-        },
-        {
-          "sha": "f4fd21ed570492f9b8595a85ee1835705ce6ebfa",
-          "date": "2026-08-16"
-        },
-        {
-          "sha": "f37b2bd8418271c6b567b35dd7a42ee5ddd16592",
-          "date": "2026-08-16"
-        },
-        {
-          "sha": "05dc49e1ab4a5c14b96c7868eb12a0185d349be1",
-          "date": "2026-08-16"
-        },
-        {
-          "sha": "ca62bf307edd52caab0e65b1a2bf9c53efe1a818",
-          "date": "2026-08-15"
-        },
-        {
-          "sha": "2747984c9aeddeb8575fb29a15fff596b6da740d",
-          "date": "2026-08-15"
-        },
-        {
-          "sha": "87eaa78de0ee44db7ae39df25282c30e3696005a",
-          "date": "2026-08-15"
-        },
-        {
-          "sha": "e10cc7df01d892b12ac1ca0b54521ade98fb78b4",
-          "date": "2026-08-15"
-        },
-        {
-          "sha": "5d82e5dde1f80f9114a6bb4f401ba9ac8ee26261",
-          "date": "2026-08-15"
-        },
-        {
-          "sha": "12d21fa6541ab4ca57c440989acd96b62d017ae0",
-          "date": "2026-08-15"
-        },
-        {
-          "sha": "655e50af269a256afe0bd525bc041935a60bea11",
-          "date": "2026-08-15"
-        },
-        {
-          "sha": "bdbd087496bca078bd0945a4cae07eca32ff2635",
-          "date": "2026-08-15"
-        },
-        {
-          "sha": "7278da3685d8278e9eb35cead84c7a0f275e0dc9",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "c09a820054cdcf23c65df8913c2810deefdf335f",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "df1bee4595772cecddd0d7b5ce03106894ba1aa5",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "b89bd66549f50272723a1f5f18ce04e917fdafa5",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "a9c9783514e837b3ff803d854dcd435cd3f504c2",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "0a015f8f1954c9701be45a3adbcb3e9d9e711ed8",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "40ca42fa2b52a193cb55b5b960801cc3928c6e3e",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "237b1d7bd41604961ce579ad0796790779cb7575",
-          "date": "2026-08-13"
-        },
-        {
-          "sha": "5779d98234ed2f60a32eafa935bbb4039e536736",
-          "date": "2026-08-13"
-        },
-        {
-          "sha": "bffdfcdc54732e2898a6efb8a3ee97c1305ef9d8",
-          "date": "2026-08-13"
-        },
-        {
-          "sha": "9d2fbe0090c8851c8a3f5e458712c6b48b2f1f24",
-          "date": "2026-08-13"
-        },
-        {
-          "sha": "eda93c3b08561ce1c71727c86b1dfb52d5d97a2a",
-          "date": "2026-08-13"
-        },
-        {
-          "sha": "66d6e97f06a35a3109e547f247b690ef4189aec8",
-          "date": "2026-08-13"
-        },
-        {
-          "sha": "5788f99daf39c8d8f44edec9a2271885a9227bed",
-          "date": "2026-08-13"
-        },
-        {
-          "sha": "98558d6d9f7f469bdadb0e4b8398b54469d391a8",
-          "date": "2026-08-13"
-        }
-      ],
-      "merged_prs": 9
-    },
-    {
-      "name": "Zyberlane-Design-Library",
-      "default_branch": "main",
-      "language": "HTML",
+      "language": null,
       "languages": {},
-      "language_excluded": true,
+      "language_excluded": false,
       "commits": [
         {
-          "sha": "baf07e5c6207a2239fdd6e33f9fc8fbd950bec82",
-          "date": "2026-10-28"
+          "sha": "ac409072d8477f11c2c08b34e3bf58d99cd17161",
+          "date": "2026-11-30"
         },
         {
-          "sha": "712be26938fd871c6ec578877cebb54ef607619c",
-          "date": "2026-10-28"
+          "sha": "23b53564f3bf02c4a4e4c24d01c3b6c3fb9af46a",
+          "date": "2026-11-30"
         },
         {
-          "sha": "0dcd9d6c36e0b3948ad26d9847cd037bbfd6c7cd",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "541cbe3b5989b067dd4903bbbdf58ebddcf0d61e",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "19833ae419a9d6e475bc52b3ce4c5babb23e9cd5",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "8461d1d49bbd88435f0c14a3906a43733f28b6b4",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "249fd4de719d91e75875c9b3f31991ee1e1bd1f5",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "09ca0b5f2cef69cd490a7b4148b6850a624d5b85",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "11d66204bd0b67268a7b8c4cf77dfec6a155b477",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "b8b05007963d704ae642d84477716f9c0cef3cc7",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "bbf9dffe0dab515c2803774523b3c6654807b729",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "c1bb65b783c4870c22ae3d4b8703563341553828",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "71880f16745e8479d24b2a1ee8320681f9c9296d",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "8faf3527e22476c6fa70fffe47e03a37d048afba",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "68029e9f767541492bf9d1a8f9c8de647e32d5f9",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "b24242cd93257460b3998cc6a15dc76ec9fd7dde",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "1070fa90a2c7463981af3c05ba89256b17c50281",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "d080862e8a27c3ae193887f33311c47cf3c08092",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "3b3699b25857b759bb3bb66c4aaf419daceaa29c",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "106d49097a8228282aa2264e8ee93ed72595c94f",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "02d3e2b05a1883ff1f8d2d63dfdc7c56801446ae",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "559cb03db416ecbc6de9322aed4b8b0779c63666",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "5b84827e5c7d69ee4466b2f6e653c30226a5defd",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "e6795834d8ab17e0fe31307d1d4b974b85a9a0b8",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "075244f5a9bab7de5efa9fe33ad0122c54fabb8d",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "443d754c32e991a5392c446ff392a281a1a7d5d6",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "5305cd3f821792c322fcd43b2efbc8cede5e68ad",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "75e0fd654dd26975c97fe92f1843f99b8aa670a1",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "f5828f0425e6df418dd5075e2bed04ea6b070a47",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "3a1f46ade663835202c0682176ef65d983b374d1",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "e3d5858b92b16e17ac036fba9375172fdebcc0e3",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "e7fc36b0cab0cc6ee93ce3a228a9fb430c2bf055",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "67dfd65ec5e37d52010c04d6dfa39f261c2a8079",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "1d63c5c607273bb96f0921f5bf9df70ab1979978",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "af10be19870e808890d68063eccbef136ad0fe9e",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "4aa5b11042b38b0f8a577122d6ab7eebb2266cdb",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "a101fcae7f4fe43ceec56f0337a172f04e10d769",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "f4cd268e8fa2bec44cfe3344e0fbb0ee6006f74e",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "5b0de3a04075e53dce891296a8f7894eb0ccf7c9",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "b0d6ae708d9cae7074756702c60ea225f3828116",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "e8a7e6bd679c0ea895147f74fb2775c94690f534",
-          "date": "2026-10-27"
-        },
-        {
-          "sha": "82eb497ff89885f69e2d460eaf9aa69cd4844c16",
-          "date": "2026-10-25"
-        },
-        {
-          "sha": "eec2203dab08ffb7974dd0a40237b5d646197ada",
-          "date": "2026-10-24"
-        },
-        {
-          "sha": "06e20ccebf6b58dce76e3b0c05e57c32a550574b",
-          "date": "2026-10-24"
+          "sha": "363baf0b3873f9885e92ab00cf62971bef3aa0a8",
+          "date": "2026-11-30"
         }
       ],
-      "merged_prs": 4
+      "merged_prs": 0
     },
     {
-      "name": "Zyberlane-Website",
+      "name": "Drift-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "d44de9f4afbfc5ceccbc5c69a5a9a35c64bcdf24",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "04fc900a03f27058791bdccd10d81277bdf15b6d",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "07d849d8b2261e4f1e99cfac5f2969fc8181b431",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "cbab7f53ddc41c6fd5706ac8e284e4c86ad9d5ef",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Elora-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "1ccf6bf95be12e3e8796a38dcc54eccdb55cad49",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "6f71c87fde89b895a4187faed688061deabf0b8e",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "443f7dc4ffe9e2265bd04d7203b484f084cdcf95",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "65f6c36c0aba36484c79e04f339a5dcc51ac83a7",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "8aa3f6c60ae5880f37ed6637d0b6a92aa2597635",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "95f89d3cf4e9c6369458197fb26dc832a0869c35",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Evercures-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "5cab5a17048f822916aa6a05033bb42aa299dfa9",
+          "date": "2026-12-17"
+        },
+        {
+          "sha": "843fc13ab9475bd21686798be15697f17c3307e0",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "FolioBlox-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "acb9946fada77d60fbcae18569030edc6a6d0d2c",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Fruitivo-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "e4b2ec633d29878002afba7747f90feb43e47e83",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "32d87b48fe6b96153ebc2a86daee0ee7b9e708b3",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "4f68c206e6e293e015b449acfb0e067bf8c0720a",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Game-Of-Thrones-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "7bc465efeede647ba2b5398607e86ae9f0cd9d49",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "c40610dbcd771c50ee61c079889226dc22bf207e",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "d7c2283e95339e00990bd9d790d6a86bdbb8d19b",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "41115a0ba5c3af4a4bb480ade1a1891ead247b45",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "c681d48e9be63c5441e7e5407b2b7d9580227ad4",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "c83e709179cb8632e286b921d3173f2b04033e8f",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "ccfc3e70daff7125fb61a3e1f0cfe2ad12cbc635",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "3ac96d8266b9c5693d56c09cd2928ff0e1bfdb13",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Ghost-Rider-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "9e126fb6221baf2d2cf763b67a733479c9891be2",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "567f97302b0a74e209e1414d746d7fbb9c3d0949",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "766c291eef505d40b81b22ce5bf7a350eac0c13b",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "GLASSHAVEN-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "b8e2c32f26260b6a579d55139c87c228989daf76",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Grain-Theory-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "11586b322851b01dee791a69e6418fa17f784d4f",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "be64c3999108fd516b38519859eb689e15290425",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "d4cc15eb4aa32a3bc4fe6e97b73792e1ee81eab3",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "bd5ac2f11cd90fc87bc90f4963ad2a1bf18e495b",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "84df11cfb05c83760987f0388223c22c66dc3d11",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "c51781a89047e5b79001fc07c316a1382ad1a721",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "2c36bd0945ada6ce9a66f2fbdafd4cf866e6c61d",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Griflan-Labs-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "475f98eed86eb4be784523cd81175dbc2522dc46",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "06a33ec8c659a4376322ed9ce495830447bbc634",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "3b3e6c879fc31707f7bc2a70ee1aa90ac5e4ba23",
+          "date": "2026-12-14"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "GTA-VI-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "2dadd32bd46e2b21b10c8c7f9543e86518b14ec0",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "2683204120a6da59b7271c9d5319fc0ca1768704",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "29d19ad55e4363bc4c5c69cb0aa3ace4793ff01c",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "380b54e2ccccdc62dc1873c424914f3db0439af1",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "a33bcf2ad2e6aba11bde316ea6d67e12a79dbcf1",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "136beb957b7a0df3049ee98d842baa4761a5b84a",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "883376ba16f18ba5a2ef0192ace7d774f641574a",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "f8acc15ab40e8e6109e6fbddcf11d48f1b58ff4e",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "HIM-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "29e13f8c113dc3d961c3b026a3c6acedbfdcf87d",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "b14dcf4e76da8ea043572123c24b740393accd36",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "f81e4d94a3ba34dcc10df0345f8d0c5cabd100be",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "f5516fb164a6fb2c7af9a8bd739961d1ff46bfed",
+          "date": "2026-12-03"
+        },
+        {
+          "sha": "8c21b112ee18a195fe6c7c4485e60091c8a8b167",
+          "date": "2026-12-03"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Holmchrome-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "86940b9e60963639f4bcfb08ab0888a3d3ac1482",
+          "date": "2026-12-14"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Huely-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "50b9a2265632a9664cf40d9067cd25dfa804cc87",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Indhu-Studio-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "f4031198aae98ac9a9f26604a93e98498dfa2494",
+          "date": "2026-12-17"
+        },
+        {
+          "sha": "f6dbfc2e08ae538698071d241d0b2c8683dc2bdf",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Jesper-Landberg-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "11ca853ae0f9f0eb7d447b09597a8686f1c9b443",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "79a32bb72038a51cb78ff8d258f937d9aac4524d",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "18857fb8df5b854d57b93572a31951d677955967",
+          "date": "2026-12-14"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Kin-OS-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "3d7c290a6ac3190d690b7af13a7eadceb631dfde",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "663bd3f6c3391898ac9a7cce4e440132897fc09b",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "249d4f246336fa74906581b5a3fe2ac42c58f51e",
+          "date": "2026-12-03"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Kingfisher-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "5001febc137521163b5cdcf07025eb35295bbfcb",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "db47afe14c0aa5a797478b86f2960f3e8e86e912",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "814f96e6c2c3a2a64664d06f32aeaf2c653499c3",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "e0154f4a75dcede16752c82899cd8f237c080b95",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Lumera-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "2f40dc05b05d87cc7ab1c314d4a23bee6e7c5882",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "dcfff7889cac7599b75ed0b2ed0ec00c1b9a8870",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "c29ad2cce9af108cefdcf841bb2ac026cd2c6a96",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "a6ad979969e37372153bb0047fa35d163e07b24e",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "af99cc7e0e407a4ce49b6453c2104f68e2a39b3a",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "187ec25a04d751db1b91fb0e791d94ea3f495792",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "a8092968d210315f377e8bd099135482bd956f8a",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "f965e173f1c0c0c1096ceaed3066da911aa05be8",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "af073e62d7d0202f9f23319a2e874fe4a5fc21da",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "8d751bf9035f616bfa253776287a4f3368c0dc0a",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Mamitha-Baiju-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "98e6ca21e76dd6d6846206e5e5243af27effaddd",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "630024d50cd448d7c2416fdb811d9ebed298dfbc",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "cd511e00bc25b486dc948917e965e37fa04ec00f",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "03581d054c3f044601ca33f7817962d8820e6347",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "cf302bf59e659f23383afd9014d432d0a308b110",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "f842bf07298c5837d8212b1ecd1d48cdd7f97daf",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Meridian-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "cf8e07057e9b4934f5167a03b69dd84e7f4197c5",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "e86d4807a69307e5d09e08c65f20f4209d0b48af",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "34378e5baca1df6e6d71abbdaf21d2e4ee40c948",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "449689edc5d489ea276bd341ef2d62c5e6e0e855",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Midnight-Moon-Tattoo-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "9fdf4ee0fc423fa350dcba6a9faf082468c41747",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Morphe-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "c5c13c41edd5077dcb26ca3766db2c73eb426b21",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "683274d65e8b052ea0bf71c78f11cd93a2276c28",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "7de7a6c5e3ca9addb451dd930df8d09ed44fdbb4",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "f9dfc42c75de0b903628eadd34bce4799bbaf1a9",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "9b8b1252bbfd8664461a64edfc9bf3cbf08a8d96",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "a2e5a44886ccb96d8f10e8b530924046d9270877",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "35d7dd381998d941709c67246d1dcc7fca8578b7",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "03590759315c1a85a088eae454628a8b97379e8d",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Offgrid-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "323ae638f69aba5e77ea57aecf4967590e70e14d",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "43b92a5a2c7a1496ab85bfc2e594a2e351ca5806",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "c756fa429f61ad6a4f10780efb3595cbb8dc153b",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "9145f58da53581f974f969637d88b09d889494ef",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "eb74e63f1c3dc273db628aea7cc7f052c169a47b",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "7882d30f6ab456d4cf1dc1d588b75289130ab5be",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "OG-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "dba8697221067a4555424b197a030021217d5080",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "711980fa9c198916aac8529da3785b9a78fce919",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "874ba2b0d9e39439e0cd4cac0bbe996578805e3b",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "a390c3a74511f84fc396b0bb17ecaac45c264c20",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "0ce6f3e94dfb9d03c71165844323b6599f6e9181",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "cc42af9337b75d8960fabd60196d7cc48786db6d",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "f4467ee2b83999431416597c6a2a220da157a5e9",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "One-Piece-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "402ca79831c35bf5fcd2dee7c4a4323070bd22b1",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "0ffc5afebbbad34b7f0f5b955899c47683ee5dda",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "bf1d8c7b0db5bf6107659913370ab8331b6da790",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "52be631d772e881fddf5e446136427c8c9d2d5fd",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "80ef00fbdeb68f6f4ec947f30eebe3935f8dc1e4",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "a5e105f516688b864880c313e25489c9d910f840",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "50931f7d57d8cb2eda6508b5dc650c6062959f83",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Orvex-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "8e1b847e0f695e103ab0e5d9dfc4c3ccafe527ad",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "2f12031a86c3384966482b57e98e23a91b019106",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "8ebe188d67c8200caffbc60dbee74adf1a7bfa4f",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "f724c90e733df84898449c5ada6225a108835d1d",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Pegassi-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "399ef2427eebff13f35854bfa4e7369cf7fdd9b1",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "46256f043f0346f78f032b0836557cec80cba642",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "4267920cc5562fe8ecb3f01374b588eb18dc3fc5",
+          "date": "2026-12-14"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Project-Cult-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "0e91fd518f35275011f973483ec98f48d648903c",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "34bcb3dc89840b4d30be7d2bdcfa626521cedacb",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "5d4ebd75a93cabe0c8dab2aef6d2408f438a7432",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "c234a5f6b5eb57fc25f2bf60ca0e6299297d2bc9",
+          "date": "2026-12-14"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Radhimaa-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "1e0e3465f354143bd592cb06d8e734a45d440fcf",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "99a104cabf17715aa02fe228e428d43d43cff7e8",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "b3836bfd5aa361f5e5b038b26c8a49485a52af9f",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "da146cfc5abce7dd687c439ca0cfba52856e06e4",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "15dd24efdf673c317e0a14d4388024f41189bfdd",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "0cccacdc23d0c91df99dbba2794a818c7b24bfa8",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "63c4f4a7f6eb70bbde935c42557714ef4cc108d6",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "a018789632cc156b53bb0dde60330ba4627c2dd2",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "8f1ed831b9d78df87b766eddb820fec1d62fc09c",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Ramani-Talkies-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "7d2caa045ff008c0d282d74560bf80351fd2bbc8",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "82b9a609a716f1214b95787a22303fdc49f69990",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "7ff13cf5aa4742372b10d62ddfd63414a5a96410",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Ramayana-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "973bbf6e38ff0674a556adce6f24b153d8767a09",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "16f94da2faac22e15f5a6728369f875d89db64d5",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "a923cbe07e92d1eadd4a3ebb28ed3f8d4aedb708",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "2f274a0cdb72da8426e7d08d174aeb5823a88af6",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "d81a7c6407b9d6258262659b771417a266dec70f",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "402327c16d85f61e431533e62f3442fda0e0963e",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "ef398a83ec463e5e60f5d3f40e667ed550380491",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Rasvi-Foods-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "34bdebbc9d9c30ec46dabf3f634856f7c345e21b",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "7497bcb488f18c48d69f007cf7d38cc0d31b0f7e",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "3583325c4b04b4cfceedde9d65b94741aaa835bc",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "bb5b5bf9fc40dd7ffa2d364c7200bbc815032804",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "1c50550fb89d42a072fe650a68138076d424e728",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "047823cc92653c66d4d98303fea9cc4c7ec521f4",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "7122805ca17b0688906f576fe611f8b082793e87",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Reverie-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "89ec669847614288f275bb186702f1e6aea4ae9e",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "1d1f096b0adc967453d122f3aa6aaec114d44746",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "251e89a91a007b4531421b02d66567c16c666ac2",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "25a2fc2850be36ad5bbae480f9f1d5ded5f5ee27",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "cee0f23e5ab2a4df95e5f7233bd50dd50c11fd57",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "e5ea5ce5245b0c79ff6d08a8767d7d9262b1e872",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Saghetti-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "3e86eab19a40d252ac80511c987922f2ac4f2b6f",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Salono-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "c36d118d27acf971c157cd6a71a4630945c07f01",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Sanpeggio-Pizza-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "5f6b08633cb0550220a14e711a5524b572dfac43",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Sedile-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "70b06656a3b627d4584863b669ef7d7f007528fc",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "e7c478e639c7418b0fdc37751d1e9121ba172429",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "0f9e21589950d531058f4b1ab27e60bb5ed097ed",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "89184721b547a368a82ed6ca7132966639b08c14",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "475015302e2608f5e1969a634f9054b8c683fd27",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "a7a971b239f25117e9d67151e15c06a53ead5fb2",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Skydrone-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "87ea2911058c0b1bec2cea063525fcb815b1b78f",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "9a3ff4c4d35bb7b129be4543dc466e828f0c9cda",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "09975f5238f95d9b5d59e9736b41f95f2d51eb77",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "bdbc2cf857c2e5deff8def91979416736e7c01f9",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "fc9cc872439f2d8c8fddaeb90e3544ec3ebe68f8",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "21604129163dfd307413acbe2bf39c826ed21710",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "4083766f13714029b9b0a5e7c44b09aefdc7cec3",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "42d2b688dd76b7cc5bf28b1905a41a188951f371",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "fca25a376b1a45e2e836ada77a7f017c6bee0740",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "a0d81c31edc05ef939614404ebbd90627e780395",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "fbe108c5a6a6c1d215b6d6896da357ea55dfe276",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "6d6f04913f379bf16185fa83a428f37af559a678",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Slowbrew-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "fb1d27eee1b1d10daa2e8eb61414da55d2587fc4",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "a3127fc90854a2f2aec0378465f27d06c55ddc6d",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "1a45e717600f8037bd63728339a6c512d47a6003",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "22aa14b7761c124fd6d2f4fc5619a5958da9a183",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "69df702f4f07d175b24894efa3463943adbf4d19",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "4fc676774c27f99c0e9b843b30b013f5512460de",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "bbde05b4e36e9e96402d4bef12d2955f7f636101",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "71dce3486f4570f283e25f4a0084cb83b7aadf1b",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Smooch-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "fc9399ba8c83ec813b999e78013c2b4f79d7b171",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "32ed9310d8f42c19d4fec0649c71b92aa79c9854",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "29323d32361e1ca0eddb513548ebb979a9807fb8",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "89a54212f7026adf9c00c085e25b58be2fc8047f",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "96886440f172065b8ec0075a8d7da2023e58a191",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "138aed98b1191dcdf913b8aa75ddee6847e41869",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Synform-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "49b6a8ba7585fc92007c358273a2f087549bfb8c",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "c1579b4a6c121d365d744f8c02564fe58302af33",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "1c46eef983f996071b968ae7f8d17b71364812ec",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "53f59f394d4bfacea66b775e585a1576f04df45f",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "4d2ae2a2f1ffeb98f0f95147ab9414773d4f8d7a",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "d3835e58b54d8ee909b1f2758e70d662712db308",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "T-Art-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "d90a9431d4f2eed81f8789941dc576786d9d0d95",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "509fbcf7d85d5dae63574c85d25f8174fd4f7a43",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "47f17aaba0900976cabdedd3d76a3575ccdc2c4a",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "d5fd80c52c91dc44f0424882424da392482d9ccc",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "79eeaf092296f06603dca27fc74f6bc297854c6e",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Tattoo-Studio-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "0af3378096c865660c72419843ca484bd0f0d2ac",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "ebb0628250d01e46324c57fd0b3b7459db9a11be",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "95933468b2518cd8a5ee1647783d8b6c953e3d35",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "5d6a5f693c6ab5220444640d7b20a624c650539b",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "e01d7dfd0d5ce1982d26e3449e5c1797398b442a",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "75037fee20b2dc7c0cc2bd86ce8c9317e288c309",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "836b8ed464a0591bd3d5d60939ce0dc2913e3bbf",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Tattoxa-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "f10809333249ca0ff28da541484f959cc005c836",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "e28171bb9d1d94c1102772291f25f810bf39d572",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "The-Invite-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "cea9ec8028f17742f62cc450e86826f662cbf2ad",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "7e80008dd354403647248f762db06f6b85ede67b",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "c4913c68001fa97a5ba4a86c979cf52cd6d92529",
+          "date": "2026-12-15"
+        },
+        {
+          "sha": "bb3419f65f537ddf80d4f87619381dec50e96099",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "THEN-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "6607c145ff19fd5a3be5bfb9198157867ed67abc",
+          "date": "2026-12-17"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Thenga-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "c6d7e0c8a64136adc459acd67110516a0e0e4745",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "221bdf6f817668271bf69afe6091ce4263c4b81e",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "f4b90129be26217cacd2084300a00875b152b293",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "afedc6b6bf98d8768e91d5b2a3c1811da944a3d6",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "1d57052f78487c14db611e66d7e39b6a428c2194",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "ff7db58e079daaa698a07b9ead0805f6c2615c14",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Tilfi-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "abe063d2dfd3744e2336644cd4bcb36e95cd8f85",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "f7bddfbfc140e641ffadbd27ed6738e370610321",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "43b9465472193e944e5ae06b20fdc311e0e5e487",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "731155b8ce0708032d27a2928c1f1a5b3b8c5d29",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "eb19b0453a4dc4cb7ea599b5ea10b7d2c9fef578",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "05ef32a023ec74a69119a61cce9c0864cf498f68",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "26308b64bddb9868794713b73d91bdaf48a4c805",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Umbra-Website-Showcase",
       "default_branch": "main",
       "language": "HTML",
       "languages": {
-        "HTML": 278121,
-        "JavaScript": 203055,
-        "CSS": 34504,
-        "PLpgSQL": 1574
+        "HTML": 15827,
+        "JavaScript": 29
       },
       "language_excluded": false,
       "commits": [
         {
-          "sha": "2bd10a2dcb9f3aa179faeaf6103f89dd50c84918",
-          "date": "2026-10-30"
+          "sha": "59f612d6ff20b8a29aa116099bd7f0ad38000936",
+          "date": "2026-12-14"
         },
         {
-          "sha": "f1aff074c0ccc8d0ce0828149ccb10d4af1b3804",
-          "date": "2026-10-30"
+          "sha": "3b9a3e74c47b44713078b3bdaf2ad073e2d425c2",
+          "date": "2026-12-14"
         },
         {
-          "sha": "71cf029b4f15e274e44513f443d07f4b4874a1f0",
-          "date": "2026-10-30"
+          "sha": "0fa08dce42834edf07079332514a76abf66c6ef2",
+          "date": "2026-12-14"
         },
         {
-          "sha": "9c04f732498884783490bf6d95bc48d7d3dd7139",
-          "date": "2026-10-30"
+          "sha": "28cf502e1093ab7fd263fac9c0dea5d20b0d09d3",
+          "date": "2026-12-14"
         },
         {
-          "sha": "0b65d328192fc040af7c8a4c90319fe0263a52c3",
-          "date": "2026-10-30"
+          "sha": "1fe1d8f21baff472799fbcfbe635d0b4f4231117",
+          "date": "2026-12-14"
         },
         {
-          "sha": "de0bcbf4805b8da580b1244b96b813a15912cb4c",
-          "date": "2026-10-30"
+          "sha": "c8751d39ada4177a15bffcfcd7bc1f1caae6e68b",
+          "date": "2026-12-14"
         },
         {
-          "sha": "a27bb221c2ea3318e786094a9249faf9bf5d0115",
-          "date": "2026-10-30"
+          "sha": "6dfcd84cec122efc28159bcbe32de24ed1bdfcfb",
+          "date": "2026-12-14"
         },
         {
-          "sha": "909f0077a5a7051ec60783528549efc0dfef8973",
-          "date": "2026-10-30"
+          "sha": "1050eabb360392e53c7c7968efc7f42297ca3071",
+          "date": "2026-12-14"
         },
         {
-          "sha": "8725e8d0f60d77d19f7331d67bf3b4aaea8d65e8",
-          "date": "2026-10-30"
+          "sha": "9a1d6adb963394990214bca9ea2caa90ce78810e",
+          "date": "2026-12-14"
         },
         {
-          "sha": "125c8926da3749ed3692a9ab99ecb27560251d08",
-          "date": "2026-10-30"
+          "sha": "aacdb48b8e7b6c029379a979f0d0a841ecc68309",
+          "date": "2026-12-14"
         },
         {
-          "sha": "7856ef8c27d0595592fd922df7a6ab2a9c5c525b",
-          "date": "2026-10-30"
+          "sha": "f79db60e68febb56f778ff775f9988d4006105bc",
+          "date": "2026-12-14"
         },
         {
-          "sha": "9c7b0dd3320d41c2b6568d80827cbb2275a98f42",
-          "date": "2026-10-30"
+          "sha": "7b4a4c311001e88e14b05b908664ff03448d5834",
+          "date": "2026-12-14"
         },
         {
-          "sha": "34b579bf0e2b10e349c8956a81b08b074c02ff35",
-          "date": "2026-10-30"
+          "sha": "f3dd0ce0946e581ee6f4e3515d16b7b6525eee17",
+          "date": "2026-12-14"
         },
         {
-          "sha": "9ffc6fefdd7469f587b674dd5297928b3be685a9",
-          "date": "2026-10-30"
+          "sha": "425bc641f363775ae1024d6cf80008b9e3f50f25",
+          "date": "2026-12-14"
         },
         {
-          "sha": "465f96733b2c31532a82171ba36a0168849a382b",
-          "date": "2026-10-30"
+          "sha": "cafe8df3a5cbc03f401d667de42238f2b47bc187",
+          "date": "2026-12-14"
         },
         {
-          "sha": "2a334553fdbffec175263eede3f60dea1fb57690",
-          "date": "2026-10-30"
+          "sha": "27d47be96749e670fa58f5b639316820d5558665",
+          "date": "2026-12-14"
         },
         {
-          "sha": "645d91e041c32871109726dbf679107cc95b4731",
-          "date": "2026-10-29"
+          "sha": "46fd2705e49bd7823a68ac6e258bf41912afbba9",
+          "date": "2026-12-14"
         },
         {
-          "sha": "426453e4fdd94499d0e18b4c441026a942a01dd8",
-          "date": "2026-10-29"
+          "sha": "5a3bb1ad609ab110723925cd3501c41ca749674c",
+          "date": "2026-12-14"
         },
         {
-          "sha": "5fccb505ea4fa7785f41ff8a0999fabef9c6c50c",
-          "date": "2026-10-29"
+          "sha": "a17f42981192a6185ae9729d7ba889d7f3a54c3e",
+          "date": "2026-12-14"
         },
         {
-          "sha": "e54bd322c9c3fd035dc11123c0c99b6606730e7a",
-          "date": "2026-10-29"
+          "sha": "c598e030e69fca6d4a98a6df014e3620f2818bc4",
+          "date": "2026-12-14"
         },
         {
-          "sha": "d348ae7d74938a3b594272b2b4c06cd6b8704fb9",
-          "date": "2026-10-29"
+          "sha": "4ed7a45f1332135322454424a5cc2ae0ab8af4f1",
+          "date": "2026-12-14"
         },
         {
-          "sha": "c79640b0bc705fdef55e6eedf790fd1827c096fd",
-          "date": "2026-10-29"
+          "sha": "350e12fad064a9483e05be73e8216af91111f090",
+          "date": "2026-12-14"
         },
         {
-          "sha": "02fe9d7a6efc1afd9515219d08d6ef3bdb74a000",
-          "date": "2026-10-29"
+          "sha": "752c9a25e92a2fdb312dfd4c7b470ec142089f98",
+          "date": "2026-12-14"
         },
         {
-          "sha": "05a2a9d8203dc7b1f152cf5564ba5e9b17064f76",
-          "date": "2026-10-28"
+          "sha": "fc5e42418aebb6d441e6f50b4fad150101b00fb0",
+          "date": "2026-12-14"
         },
         {
-          "sha": "207117584a3d5968717796ac9e3db49341a3acfb",
-          "date": "2026-10-27"
+          "sha": "8c28a1c23151635a4df90c3fc1e076fa667edc17",
+          "date": "2026-12-14"
         },
         {
-          "sha": "089dbf54a59751a8cc7a0ffb24f1d344bbd2d19e",
-          "date": "2026-10-27"
+          "sha": "d959797bbb94b400287343e51dd65313846347e8",
+          "date": "2026-12-14"
         },
         {
-          "sha": "c5fbc1e2cb5ae84eadcc0bd1649e06f2456ab291",
-          "date": "2026-10-26"
+          "sha": "aa14e6c6fecdfbf20d718b67019be9fd612f8ecc",
+          "date": "2026-12-14"
         },
         {
-          "sha": "2f67e638333827db30a0741365ff897ae7c965fa",
-          "date": "2026-10-26"
+          "sha": "f01f3e059f4ad6542d7c56a7970f55e90c42233a",
+          "date": "2026-12-14"
         },
         {
-          "sha": "211ce20fe5a6b13a053197f95c0a04cff5729ab3",
-          "date": "2026-10-25"
+          "sha": "66dee97ee631284a38bee704380daeddc00a2593",
+          "date": "2026-12-14"
         },
         {
-          "sha": "03688a6d8c2394f3a2769bb98d79ff33ba3f8d39",
-          "date": "2026-10-25"
+          "sha": "96c3b06fff3e041ce81a7906dd456737aec625e7",
+          "date": "2026-12-14"
         },
         {
-          "sha": "3de39d760408a4c22228557087d4f48d0c31555a",
-          "date": "2026-10-25"
+          "sha": "4b0c7b4761ba80044b010fa5b82f9d66b1407fc6",
+          "date": "2026-12-14"
         },
         {
-          "sha": "2f165e90199d5f22ab1522195106c49bf60d4854",
-          "date": "2026-10-25"
+          "sha": "62cdb296e70703acc8e649a5168d0255a8629d80",
+          "date": "2026-12-14"
         },
         {
-          "sha": "57db447fa9cc7a06e15d2368f5a09d8d5c35c946",
-          "date": "2026-10-24"
+          "sha": "3059b624a32e7d16f8533ec26e486a632f8b9a7d",
+          "date": "2026-12-14"
         },
         {
-          "sha": "7c9f4f71c20a541f7b9c447851bdffc30e239b95",
-          "date": "2026-10-24"
+          "sha": "f1e74b5075cbb83759fac97232e2bed5aee6d6f6",
+          "date": "2026-12-14"
         },
         {
-          "sha": "6bba0c4139a878b735072854b01c6c5069ff8e65",
-          "date": "2026-10-23"
+          "sha": "20a1970fe8a701a18fcefa4416c97a8a37eeb649",
+          "date": "2026-12-14"
         },
         {
-          "sha": "3084401ddc29886f4d775dfe38ac93f6bd1cb6b3",
-          "date": "2026-10-23"
+          "sha": "69ee28d1e0e3642c7ce2281a91a3e58145eb5211",
+          "date": "2026-12-11"
         },
         {
-          "sha": "28af1736c2ca6e3b5841a9f1b3b849d12381c88f",
-          "date": "2026-10-23"
+          "sha": "fa7af2b9d69ad41463625187d7c6a0d1faf60968",
+          "date": "2026-12-01"
         },
         {
-          "sha": "bd69a8e6025fb45383c2e71f73c72c68be57a80e",
-          "date": "2026-10-23"
-        },
-        {
-          "sha": "c82a3ae91a04baa8aa9fc55baa5605b9d2ad7435",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "77027d0721990a730adfa8c538cffa1f06eada69",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "b56770e3ecb6c7b3ff3a08c89edd68a4645815e8",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "16a8baffeeb09dfc2bf6225c5771f29fa8ccdcd9",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "7eeb28f84aef5fc73896919600383e10a942a417",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "637cb300c28e005e4ef735f42a1f8203b1f1bacf",
-          "date": "2026-10-22"
-        },
-        {
-          "sha": "c408218c4306f0e18fe635248238502f5c98fa07",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "530a0f42bc2b89e85ddd10850c9068b6d6f79484",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "907802158ae6f81beb77c307c85f06d897853ca5",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "3e9c0aecd1011537526b6801cccd66abdcc571ef",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "b48ff610fd089543647afdebe86ce9ceee26bf7c",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "67889650a7bab0a0d3e1ec5b7a02a1fbc48bdc40",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "a5241624f476c71dd875f93d82aee8f827d937a9",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "1c0b071fb535fcb08ba03a470829f4ee9da545cf",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "bfef891a795d94dda508ea2f1bee0e8f4a88d688",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "b2eaf026d032369224e38208fde0114057edd5df",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "40ba8adbece8563847b6ccf650b09ee491ad90e1",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "23f27f14a88c113f26ad9162a1a5d6c7f94405e7",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "091d9582d23306ccd34f22be8b22af80fbf82fea",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "c33e8e363233ac1140bc96261ffdf98e003eb334",
-          "date": "2026-10-21"
-        },
-        {
-          "sha": "9b4bd70dab2cb1ca72ef94e3697d5e726e8da6ab",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "5fa0039b41f6b4e348e434e7d62830e87f44fe48",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "d5339dcbc8a51ce39cab950bb5cee38ce2b6b9ae",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "d6a21504a435032e64ba45eb14d294739ea9cfb2",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "cecc9ab06d917a7c9172d609a0963b9e7a1be20c",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "e984c63d6530f45d0deee39a1a4e31c3b15c978a",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "72c9ea095141792ac5083823a2038f349b9b155e",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "e6ac405b27d7248af78d003ff858a19ece422851",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "644fa4c6db653f4f31217f0f25db20beb2eb5551",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "0f0ccf576cffe8279264bee58a387a5afb388b0d",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "2b30e063eb0b49351c5e593f054c583884bc9cfd",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "0eca9fe884f8db219649f4ae93f28c86915c9f68",
-          "date": "2026-10-20"
-        },
-        {
-          "sha": "94a87a0885584b057f83fa25ce4a6846ca517590",
-          "date": "2026-10-19"
-        },
-        {
-          "sha": "3d81bbb02a409df55d456f5c307f2d67ed860d41",
-          "date": "2026-10-19"
-        },
-        {
-          "sha": "40f7a8c0cbb4091c55010d1b523bad15f6164ee6",
-          "date": "2026-10-19"
-        },
-        {
-          "sha": "a94d9acf7e4a6f1f400da8464b3b038107b19860",
-          "date": "2026-10-19"
-        },
-        {
-          "sha": "0b022ed9b710eaa7ef10c4d9823d3600e5faa286",
-          "date": "2026-10-19"
-        },
-        {
-          "sha": "aacbbb86fee61b668bd62eb004673beaebdb66bf",
-          "date": "2026-10-19"
-        },
-        {
-          "sha": "b9d149110c0429137d3eb5c9b041bb166a77cb87",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "edc1ad5643db301192871687996f5a50dbe21f35",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "a7460b27f6673171b27723850ad7e221fa295186",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "ec5b3165d6ec27fb87022f6fb2c1e9e6e2ef0848",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "44cc5ff47253f28215b2bf5cac1791052b26ddba",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "5e8a1bb3f25cc72b70d6d10c534106909768e92a",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "70c6f8256f1430efdef89cb153c9274fdb6e0cd3",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "608429042726d6cf3205bc1ac6f7f1af848f1481",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "c1c6750e714f0003888fcf4ae07dc5eb4dbfc6c4",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "1b1201d3b42c9836fa66497a78e0ccec2c716328",
-          "date": "2026-10-18"
-        },
-        {
-          "sha": "786b5ddd0fc899620067bfcbd913fe67fe6c17a1",
-          "date": "2026-10-17"
-        },
-        {
-          "sha": "5c66e97ee8f629cafeeeddc56cd4be9bcef42979",
-          "date": "2026-10-17"
-        },
-        {
-          "sha": "1d308e3560d7a878cd241066dfde8c3158b63c99",
-          "date": "2026-10-17"
-        },
-        {
-          "sha": "c764fb4d756809016d611fb8ec3bc509c73c17cd",
-          "date": "2026-10-17"
-        },
-        {
-          "sha": "c86214dbe77caeddfecdf8561efdc872f3803209",
-          "date": "2026-10-17"
-        },
-        {
-          "sha": "f0a27c0c460751a80f82122b9e2fd72440c62ac5",
-          "date": "2026-10-17"
-        },
-        {
-          "sha": "61567787a80b06ea4e42ac40ad27eaed008c28e1",
-          "date": "2026-10-17"
-        },
-        {
-          "sha": "8fdaf12e8c74d705d976f9bd5036022a0cd66444",
-          "date": "2026-10-17"
-        },
-        {
-          "sha": "f844e7a968c2343a499bd546f708188489414f15",
-          "date": "2026-10-17"
-        },
-        {
-          "sha": "73908c1f9006ea320b82f55a745ddeec13c51b39",
-          "date": "2026-10-15"
-        },
-        {
-          "sha": "fca59c9bc34310abbbd67323dbe3c8ea07008cae",
-          "date": "2026-10-15"
-        },
-        {
-          "sha": "a13f55e36ce7889868bf71ab99624217763087a9",
-          "date": "2026-10-14"
-        },
-        {
-          "sha": "2fd090e8289dfe8097cbd7f365d9484d6040c938",
-          "date": "2026-10-14"
-        },
-        {
-          "sha": "02987a8bd534bab085dde990e6aaf976deebd18a",
-          "date": "2026-10-14"
-        },
-        {
-          "sha": "a5d52721c9e5c0468a834b686250adb6416668ed",
-          "date": "2026-10-14"
-        },
-        {
-          "sha": "332c8106ad129199b5d616f95a1aaee32a06247c",
-          "date": "2026-10-14"
-        },
-        {
-          "sha": "d7c8424b3e877fa01bff691b45a31cf009e008d9",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "b955796d8f7da78b292655bd211659b2e5e7108b",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "f8a074a859a86ac55b0ba5348a42ffb5bac3c490",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "984534b4acd52c189a0baeaf37289dabf71d6d95",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "385d6c448e6822ecd87e91f6a88ecbcbf1c06ef5",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "3e49b49e0b9ec939bd45a1908184f76b848f62b5",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "fea60807965081443831fb8330b711bf1c9ce78d",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "82593d8786b78e6892d6590c67d9c04254ce22dc",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "0e33aec5ccebe1a8d954f2df04b49927d2069cab",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "e241939ef2239ece2a187b2156fe6acedaadb5ca",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "98a37e918686df59b8be10e5e0e86d19a17c8e94",
-          "date": "2026-10-13"
-        },
-        {
-          "sha": "ddcee4e5beef44a62205e1db5ea611c081b7e148",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "7fef89ddc87f698af01e9da5810bc5517a9035c1",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "d24112be6ec4c530a6fddbccf391868b5578e9af",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "8775a661f9aa2247733b115b21e64839f7c4d25e",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "e5d390f6c9f1e8ad7ab29d0488569a1733a3dfaf",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "4d6a139817042628cd7f8abadd314e0be7944236",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "131a9217fcf20c95a4541c0938555e51ae1a6374",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "756685f82ef0b0e5c7278699e554f77e976ecbe2",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "d9424129cd112bcf14d9692b8f3b1c8c2f9a896c",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "4eb731b49b535bc923721d3eb84a91d1dff04e77",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "432c19db94b06e89283c1173e6f105560b466444",
-          "date": "2026-10-12"
-        },
-        {
-          "sha": "ebbef1a77c402c1d5d8c1ab3aa0ca57f9a768b08",
-          "date": "2026-10-10"
-        },
-        {
-          "sha": "c8bfdb17d009233b48acaa3d840b4f476faa6b2e",
-          "date": "2026-10-10"
-        },
-        {
-          "sha": "149156d5c17d2aee94f5ad36f674520ac7f72479",
-          "date": "2026-10-10"
-        },
-        {
-          "sha": "e2dab2ddbe7362d066b1d1ef9fdeaa8de509f3d8",
-          "date": "2026-10-10"
-        },
-        {
-          "sha": "cce0db3161ba736498c92b104a5d023e6ed68946",
-          "date": "2026-09-18"
-        },
-        {
-          "sha": "ed9a211f4f54e125ffb94a0d17c21d113e5fee7e",
-          "date": "2026-09-18"
-        },
-        {
-          "sha": "54c6ea2d14c4844ccd3233d490bd38aea4150509",
-          "date": "2026-09-18"
-        },
-        {
-          "sha": "2ac77d2dab85d88d0b8aa9dbf59aeb93627878b0",
-          "date": "2026-09-18"
-        },
-        {
-          "sha": "7c8e6f4a6cc268c6be52e9c5358252c8235f485e",
-          "date": "2026-09-18"
-        },
-        {
-          "sha": "2a1b87c9150399e2e14eab39a7947bc505cc0c00",
-          "date": "2026-09-18"
-        },
-        {
-          "sha": "0c1bd7926f1a0c5ceb9520bfbc06a602d1adc95a",
-          "date": "2026-09-18"
-        },
-        {
-          "sha": "4ea6136bc608dc674969db1b93b899e80976af9b",
-          "date": "2026-09-17"
-        },
-        {
-          "sha": "ac0c984457951d352f16dd9abb14a118b95269b5",
-          "date": "2026-09-17"
-        },
-        {
-          "sha": "7286aee69fa52f2352ed79f81a5f6e707f4fdd7d",
-          "date": "2026-09-17"
-        },
-        {
-          "sha": "5791dc502c57599e5f4facf4d744de8bbc176892",
-          "date": "2026-09-17"
-        },
-        {
-          "sha": "28852e4c801b51aaf4203be81859d8c93bd97a3a",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "2908ee932f2391bdbdcd6234832f0591ac8206b7",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "a56d1b0d84d2af59c750fe92dbe6795c674e0dcd",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "0df4b682da91207e0547b41c7f1a4c54f498dc0c",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "dfbe35e42a90aaaaf96958c098fe2428d561574f",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "d96e25bde6fcddd352f82bcc97bbeed98093d9a8",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "b779c80d86b51c22c55301ea6c307f67b425f69d",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "d46101a5fe8365e2b55cf5a1a740e03fe01231c7",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "0e96d4ab5ba3c805b46123425114cd89c3a395c9",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "da69ffbda221b6f5f85e81b0404eed77baf3687e",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "86864bbf3e8a91da8421e28cf2fbe003b65728cd",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "8d9e7e17dd5d27a81c4c3910ba7370dbb2e3959f",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "97b82fd92e48cafa521dacbbea04b7f3aa1f03f4",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "3cc32f6aab0bf2aaa5a657b62f15314d8865952e",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "8a5424947086f69a725019143ef67e8c3aa89f4b",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "f960194dcbaf4f705ce192e715f97a50e807ca15",
-          "date": "2026-09-16"
-        },
-        {
-          "sha": "0ab0e49f6cb55094b3764e980cf0993fc620615c",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "4e02feb058f98d46fd46309d6ff5ece875c811b0",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "69438eb3d57d045091c107ab5816ee1d5f2c7f10",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "0b60c723fa0f950cd754f68514b31930d372a1c3",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "ae0e913840d2a95ad9fba3e8cb52b4a759563fa3",
-          "date": "2026-08-14"
-        },
-        {
-          "sha": "23eee6db6c25db6eac7042d13551548d82854260",
-          "date": "2026-07-30"
+          "sha": "a07f0fc6052ed948214ca18c032b773f62bd5ca6",
+          "date": "2026-11-30"
         }
       ],
-      "merged_prs": 48
+      "merged_prs": 0
+    },
+    {
+      "name": "Universal-Agentic-Skills",
+      "default_branch": "main",
+      "language": "Python",
+      "languages": {
+        "Python": 30321
+      },
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "81f7ab92fa7ebc47b1522e2080c66de841a5fa3c",
+          "date": "2026-12-13"
+        },
+        {
+          "sha": "0929b260f1bd46b2012afdceab6d5dab9a3428d5",
+          "date": "2026-12-13"
+        },
+        {
+          "sha": "538c0341c24d22a0939ddb6427c7a62069285e58",
+          "date": "2026-12-13"
+        },
+        {
+          "sha": "3a381149648debe6ecd6dd9771e2f9de9f3d9ebd",
+          "date": "2026-12-13"
+        },
+        {
+          "sha": "c54b06b0d5df2a039c5e47d3586548fbe7b1db74",
+          "date": "2026-12-12"
+        },
+        {
+          "sha": "9d62c68e1c3b8392462ea4f63caf673dfd1b98e2",
+          "date": "2026-12-12"
+        },
+        {
+          "sha": "9a229bb0b6ce5f195ffb775e7b2f5d8944cae08e",
+          "date": "2026-12-12"
+        },
+        {
+          "sha": "8e8e18841b98031d8a4223b7639d19b46e0a86ff",
+          "date": "2026-12-12"
+        },
+        {
+          "sha": "9bd9e19c42ae06d792f229c6f6ff5e3dcdcae1ee",
+          "date": "2026-12-12"
+        },
+        {
+          "sha": "56c70704fa5ba5cff525d3b4dde9c73c39b4980d",
+          "date": "2026-12-12"
+        },
+        {
+          "sha": "f271fbee1cf4dfba25db8b4f28bf48d311667be0",
+          "date": "2026-12-12"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Uruv-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "c48ba630cc6e4664f0c3a9e8e909b0ca4538cf06",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "99bcaebd0f3ea13a39d2ee631521c859cc7f2745",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "b0689180b025801fc37df2ecae162c464bac8d58",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "3331ab22844211994a5d42d40db83741913ef880",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Vayora-Travel-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "3a48eb4b36c83f7b56ebbf27c57650d6f1fd8793",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "de075cce60c878ebee21b727fa5e3e6a9bc01b8d",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "e397a62885a57503dfbe61cd9446507cc83514e4",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "867221ff1b82a9f6e75971afc9ff85ec4fdb4d21",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "e107e2de55a6256a310879c588a7aa6747688f10",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "5737a8d7d0c45a700467023ce1e61f0d6dec5d6d",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Violet-Signal-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "ba48a8566e14295d827a74d1b35432f81a572bc5",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "139f94603747af9d8c5398438b8c76b320f38e73",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "a4640726c97d76190494443c750b4a2f14b25f0b",
+          "date": "2026-12-03"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Visio-Vera-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "90aa1acb800fe99d81e096fe4863dcbe4b384bd7",
+          "date": "2026-12-13"
+        },
+        {
+          "sha": "f278ccc062c820549b6c0be71a22d6ec8fe9e75e",
+          "date": "2026-12-13"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Wayfarer-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "0306ef98a7c11205b18c7a14bb79d61782b398b7",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "0aeebf15e922d8d291fe50b03c67755428b8f5fb",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "d40b17216242fc9d18032b429d376c03c64ea0d9",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "417bf02b7dc42e93b2aef7724537c73b3f51b1bc",
+          "date": "2026-11-28"
+        },
+        {
+          "sha": "b4f240b7e20242069b29aee3d77819f3354ec8db",
+          "date": "2026-11-28"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Wish-Chapters-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "d6d1d432421e46b5c8c9e555919c95c95d02c8f0",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "bf5c292c63b81b6e8a29bb5c4f9ec7594a8c60df",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "abc3d98cd7996a85115dc2c5782c8c3d513c9a5d",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "7baaaa88276ff9caf049b8e15ea6c96a7c0bd2da",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "e83da3ff595bf23a91416c0dd56cd0d3014de0f3",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "1a4221d9fe1232e036907a37bc998c2389763d86",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "workflow-sandbox",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "6510d5c812a83d05b76fd89af6948731a6db767a",
+          "date": "2026-12-16"
+        },
+        {
+          "sha": "7be9ec882e204caf3ef3d19b481a321e8d21129c",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "4ae55538ebf0b28cc637e091ec95c2c54b7a4b2f",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "58aba9eb6e35f80929dc13a7bcb58f282e4ab2df",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "db04f941d26c31fbd9836b2224576ee41ab7cb8d",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "c1b425b82f4570a689cee3bf7c3fe121792a3aaa",
+          "date": "2026-12-04"
+        }
+      ],
+      "merged_prs": 2
+    },
+    {
+      "name": "Xia-Fashion-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "6155d334f44596ddcfbfc0f568165df3106730cb",
+          "date": "2026-12-11"
+        },
+        {
+          "sha": "f31fee02ef00ad3025e63dd1edea757e3d9ffd25",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "9804faf778ce5a1a838bb177f82549b8877e3f41",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "f72309b2554596298e6716b515df5d0f3ce72578",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "8dc1d5485aa846e11b28b24b9af9d4e69160b53a",
+          "date": "2026-12-10"
+        },
+        {
+          "sha": "8178a8a7b4f981084ccd60e5c6e61a36b22de075",
+          "date": "2026-12-10"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Yudha-Portfolio-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "5b45e2093b8da6588618496c057b828e534cb142",
+          "date": "2026-12-15"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Zubi-Tattoo-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "a65936394b74208c408ca96e9dd410d60ce520b7",
+          "date": "2026-12-13"
+        },
+        {
+          "sha": "089e11b912824f1583e92e40e4ebbea23eeb5a94",
+          "date": "2026-12-13"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Zyberlane-Atlas-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "b051b53c5c22d710da92f84c11e9c95c79dc41db",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "a046aeda8d4d7fa94761e20b2f61ae4f35dfb82c",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "bb3eb068a037d50c12c550965386cf912d0382b7",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "c1bf5a52ec63aa57b7aa466094755a0e88bcb2c0",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "39279f2735d5ffa5903fe1af69f4969305c230c3",
+          "date": "2026-11-29"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Zyberlane-Matter-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "ed6a8a60ec4c81269eb2629763a5780cb83902fc",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "b4244230fc7bcd93cb1bc65df6ef5357e7dbcc2f",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "2632efd17d10848cae6f15c7d2a6565a6f4d8ce6",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "e901fbeec2cdf86dbff073d72f91447667abe245",
+          "date": "2026-11-29"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Zyberlane-Prism-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "2c42acab9940e2b33fefacb9e197113fb5aadbd2",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "02f109e17720b50a9756bad07225cb3ed064530a",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "406405544123c69fcf7b5b7338651b93838a0e8e",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "466ec6a2053d791ad23fee505b2f58447d93bae5",
+          "date": "2026-11-29"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Zyberlane-Website-Preview-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "7208057c3911a274524a9fc85929b0ed60e9d87d",
+          "date": "2026-12-14"
+        },
+        {
+          "sha": "0db41b110b436cdd4aa8985f7947e7077ed61f05",
+          "date": "2026-12-04"
+        },
+        {
+          "sha": "5f7564bd2cf32b8a16e5ef0ce0cfff176854a5e8",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "91eb1072a396fbcce494a0edc0eb9fcbfd7d3228",
+          "date": "2026-11-30"
+        },
+        {
+          "sha": "22570b61b191833c4ace5ed165698e15c4137aeb",
+          "date": "2026-11-30"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
+      "name": "Zyberlane-Website-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "912d306d07af75fda035c369ee61304fdd909861",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "a924868bc00d6743251a7add6a2112d3aebf5893",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "8b46fddc4951264b24d8a495ac19b6ac8c81f9a1",
+          "date": "2026-11-29"
+        },
+        {
+          "sha": "c78736056a2b03f83c2016ecf681b5bad2796f16",
+          "date": "2026-11-29"
+        }
+      ],
+      "merged_prs": 0
     }
   ]
 }
