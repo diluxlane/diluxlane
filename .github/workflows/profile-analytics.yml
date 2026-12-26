@@ -2,7 +2,7 @@ name: Profile analytics
 
 on:
   schedule:
-    - cron: '23 0 * * *'
+    - cron: '37 4 * * *'
   workflow_dispatch:
   push:
     branches: [main, feat/cinematic-profile]
