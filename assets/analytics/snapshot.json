@@ -1,14 +1,10 @@
 {
   "schema": 1,
   "owner": "diluxlane",
-  "generated_at": "2026-12-28T13:38:17+00:00",
-  "from": "2025-12-29",
-  "to": "2026-12-28",
+  "generated_at": "2026-12-29T12:59:26+00:00",
+  "from": "2025-12-30",
+  "to": "2026-12-29",
   "calendar": [
-    {
-      "date": "2025-12-29",
-      "count": 0
-    },
     {
       "date": "2025-12-30",
       "count": 0
@@ -1391,7 +1387,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 525
+      "count": 521
     },
     {
       "date": "2026-12-11",
@@ -1463,7 +1459,11 @@
     },
     {
       "date": "2026-12-28",
-      "count": 31
+      "count": 22
+    },
+    {
+      "date": "2026-12-29",
+      "count": 22
     }
   ],
   "calendar_source": "https://github.com/users/diluxlane/contributions",
@@ -1862,88 +1862,6 @@
       "merged_prs": 0
     },
     {
-      "name": "COPPOLA-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 16663,
-        "CSS": 13142,
-        "JavaScript": 8800
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "d0e4ee6894eb2c91a69ecc9343fcf2b31740a3f5",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "f7bd9bb254059e5c972368397a841c3b75e4a6b8",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "a63d1ed9a12ce743232879104e42b047d823b2d8",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "4ef29fb253d22a2bea25d84675913b4b85e3a25c",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "970ebd65c6998fae5cc6c4917a8cd623ae23dd03",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "3732328bf20a791c628d793d155131e44414bee8",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "d4d749c000138fc9a6be397a4f1cab0fce2f82dd",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "980c8b09c2267a4939262cb51bfc26809b395c3f",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "9fe0720c4011203d3549e5268ce901618d334481",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "c571b1f694384ac285af9e04af7549d87b40cf63",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "4d77a9788c61caa9c0cae8f3f1a886a1910f15de",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "640430ed0247d25593539e89a6cf3269c7475f64",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "80e337ce878ab5efad9788b9136768e59ae02760",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "9837a090e826924ed8ba17d660cfbd1c21716162",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "93d0096be739067e788903e2579c22ce8c396439",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "788c97cefa3ec0688dfe8292677e3caf1dd4e354",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "68893e19df50571ea01731a65369ea205e3baf3e",
-          "date": "2026-12-17"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
       "name": "COPPOLA-Website-Showcase",
       "default_branch": "main",
       "language": null,
@@ -1972,127 +1890,19 @@
       "merged_prs": 0
     },
     {
-      "name": "Dilux-Lane-Aperture-Website",
+      "name": "Dilux-Lane-Broadsheet-Showcase",
       "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 47141,
-        "Python": 14508,
-        "JavaScript": 11299,
-        "CSS": 8986
-      },
+      "language": null,
+      "languages": {},
       "language_excluded": false,
       "commits": [
         {
-          "sha": "8fb5d826850b95aaab4cde4f5707741e4bb7873c",
-          "date": "2026-12-26"
+          "sha": "ea5f7b8f5dfc8ab4a87fe8f47c3ba69a7b0e662c",
+          "date": "2026-12-29"
         },
         {
-          "sha": "b4dc2be748e97396306ef9a44765b3303e8fe718",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "3b6172ab277e2d706968b9fb64b2af81c7ebd187",
-          "date": "2026-12-23"
-        },
-        {
-          "sha": "f67a7145115bdfecb09645db58020bf16b851946",
-          "date": "2026-12-17"
-        },
-        {
-          "sha": "1e00512f3bc0cb805e7173f0c85fdeb9622db0e9",
-          "date": "2026-12-17"
-        },
-        {
-          "sha": "fddffd1b02baec307fbe493e5cb061882d25ba61",
-          "date": "2026-12-17"
-        },
-        {
-          "sha": "4664a18b05114c967e6ad5c8ea273b5dc3f26926",
-          "date": "2026-12-17"
-        },
-        {
-          "sha": "0301b8c82bf5f758ffe86653bd981e4f43a8c7a8",
-          "date": "2026-12-17"
-        },
-        {
-          "sha": "111662f27692c9831067d4279ee725061e16bdfb",
-          "date": "2026-12-17"
-        },
-        {
-          "sha": "c9d7176069aa9b3ddfd9f2d23bfd773c24d0a075",
-          "date": "2026-12-17"
-        },
-        {
-          "sha": "1fa18117a002cae6d1dc2cb3c212bc3d8822f613",
-          "date": "2026-12-17"
-        },
-        {
-          "sha": "a8e9dd77f21d5e3d761f35885ae96f575472daeb",
-          "date": "2026-12-17"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
-      "name": "Dilux-Lane-Cinematic-Portfolio",
-      "default_branch": "main",
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 208968,
-        "Python": 83131,
-        "CSS": 41045,
-        "HTML": 13601
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "b1599e83d764d391f95c7bea9ea37dbe43773b41",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "5b559d0d496b7fa13d5d9635df3255ad415644e1",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "73b2a232e56fc140499449b84d2163b10d7be113",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "d70f38775251b00f5afdfb1a41e4b9e35d6d59ed",
-          "date": "2026-12-12"
-        },
-        {
-          "sha": "c7df8f976f7e181b85f086050d2bf97ae5f526d9",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "f737bc7a4b4d1951b6302e80abfacb6533b4a7bd",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "237a06a0f2fc0d17a5f95422a8d7080005f29126",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "d1e4a1845ea0776a857c16932aa13ea4743aa3de",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "7192aae7d4869f18042b30c8c4ab5a5bae21adc5",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "fd89bf464b308d777b6dcadf276ed8cc01a3ac34",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "aae4c4dc2a0a03948328f3fdbbb106fa547d3e11",
-          "date": "2026-12-07"
-        },
-        {
-          "sha": "735ce0fa93b7caeb77a3f7007b84bd50b3c65357",
-          "date": "2026-12-07"
+          "sha": "fd4a57bae93d821d0dc6bb1a44403ee407175f9f",
+          "date": "2026-12-29"
         }
       ],
       "merged_prs": 0
@@ -2196,304 +2006,6 @@
       "merged_prs": 0
     },
     {
-      "name": "Dilux-Lane-Creative-Portfolio-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 34835,
-        "JavaScript": 21143,
-        "CSS": 18777
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "17a7a0e71a6eaca216cd870ed90c2156f06a0a14",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "ce736d8b8d6bee45df336921d46a025f79b6e8a4",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "7382b834aba4c838e9ee096a52b2ef78b9c87e7f",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "92dc1176c10090129d726faf342dc6658853608f",
-          "date": "2026-12-23"
-        },
-        {
-          "sha": "d7fb81b64a6230f879a39851ab2d205695ce7848",
-          "date": "2026-12-23"
-        },
-        {
-          "sha": "cdce4729143119a0a044193dfdf8afc53b5b9657",
-          "date": "2026-12-16"
-        },
-        {
-          "sha": "8ea8260674dd607fdc59421d9bb18d9334d3741e",
-          "date": "2026-12-16"
-        },
-        {
-          "sha": "428131eb86bab203dc3ae70acee307c62e9e776b",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "17f4ca19095869120d6db8c61a4788334d9f45d9",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "50dd6eb09690ba6d75fd01e014e83f80946e540b",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "89daab55355a7325473c388a3a88ae485ea4b707",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "fb391aec69eacf1b84cd3f41f943a5b51ff85a7f",
-          "date": "2026-12-09"
-        },
-        {
-          "sha": "5a8aebd57ed0db6763c76d8eb9a9e0d612b60ff9",
-          "date": "2026-12-09"
-        },
-        {
-          "sha": "1c1a119c129707cfa2b36258631dd41e0ff37d3c",
-          "date": "2026-12-04"
-        },
-        {
-          "sha": "611126ad6d9877031cdb997645fe7cb4115ed5c0",
-          "date": "2026-12-04"
-        },
-        {
-          "sha": "53f61772dbec988d144fb630ca7c7da2e682597f",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "056d353def12ee1c5bb06c021e4ece877e93b292",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "db05d658fa0812b4dc495f0e569f1b8a780ff0be",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "604dee8350d6be0b0af9a74097de46288f42abd7",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "36151b00d073f548114d890aa57ddf9c02d7104a",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "ec48d7e593772d34a902764d0ecc8d4c575596d2",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "11cdb9ca5f3dec58c0ea5f728bfbdf37e28118c1",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "ae2e322a8431238a7e5222e832d26ea61e59a7c5",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "e7c01c9ffdbf8ace1a8371c60b27a7b419a58db3",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "573bbe4efbad18e50bef0efdbef9536a5c68a915",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "d6cac017ac70f91e3d186b3d394e2c2380ab4faf",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "c756ea139ed926b8c7137e8c60ba1debf00fe24d",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "a6a8946262fee0feb88a07ac0829692e13c93a99",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "48e821fb185a89e24e0f3d473ad823069840fe51",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "f75a6febcd140b56d5a39fae99644a7d6a7674bc",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "d5a723a13f93d67afa6096bd533a2c94cb00c84c",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "e0f272060fecc4636101017c3ac214ffd6d040d5",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "b39f205ec02705663c81bb5b4e486f0ee4ae9389",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "6179087792c8fbaad314f1c914ea08fd276013dc",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "1c6874b7b4b3bdc834783455da6d4369181afbc2",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "11e3c4aef2eb39e7c0613fede1eebd5a1b60deab",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "d6c244e5efcf7e352ae59abacd77a8da9e1ca631",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "c9500ac19bee76211f4bc2ea2efd81af7da4b41e",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "630242e1ca838e73713260ca3b8bb3646c079eb8",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "e1106cf8af746c5aeb1c29db80226f45d5244447",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "e0c95aa8aa2f961b5d3c0c8a01c3073a62f1337e",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "60bf40cee64cc629fb57acb31deb3577f5b1c434",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "5f33c1af50177ad16522e91b7bea0669476e33b0",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "549a53877d3222700e0bd183ab1aa106d3efcda6",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "10f818742e56d7e94e66cf4d2fdad53ae2bba226",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "49d95112400c4b95a6990d6e9fd126c530c60677",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "cf0e48e308ba56fc19fce101ec718e2156f6bd69",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "aa38d69c42178b9529c0e87646891f924c97096c",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "8a4dc40a2395a804d448857e6f65e575d0106baa",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "0a0bd1f837fd56a1e9309ff9331d9a03418e8dbb",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "06c9122d9e3728e149fa2fd9dfdde873e5f4e8dc",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "52fc81b89593b56c972ecd1f1b84c6e78d9caf4b",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "05bd40ce1f21a99ec991e7e4b7dccbd78c5f6a94",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "ff0eeacd5eced488ff5fb4913841b164ed18f869",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "6d8d1e735b64c06775949de005be388f764fbf34",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "a633493945dcc2a9f663e5ae864eac9418d5858a",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "cfd208a8e1d5f626c802fee4829beba465533563",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "7b759f81e7b32ee7053f86cec4d9a629cafd1607",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "e0abeb1676b491741bf176c34f59f7f38b24f88a",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "e06809301176063ae420c256909fb906fc48a655",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "ffcb8a026b519caf794dfb57e67a669526073064",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "948c22f06cbcf683b62ebd18eab50b27b5744ea2",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "2976bd9ffc1603a8963d65f54e6979b78b8f82cf",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "be379af0e68e21f4f4d2d76056e42e82acd39a56",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "52cdede2ea6d7c83207f8b7ade568ca2e320da64",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "0801fb47e61d538613b6a0657421bd8cb3237c9e",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "ba37e3d76c5bab272e577f2f5b4c5614a0543335",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "12a4ae1af5e4392f2f3d7cfc7edb361f1aae9f82",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "2ba1f527f6ff24118462a57f724306cbc90aa3b1",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "09e87c240d7b2f538a31e71098339ab4e3cf8a3e",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "53a2cb624e20e4f25da4556c11836c491769aa70",
-          "date": "2026-12-03"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
       "name": "Dilux-Lane-Creative-Portfolio-Website-Showcase",
       "default_branch": "main",
       "language": null,
@@ -2515,87 +2027,6 @@
         {
           "sha": "fe45542c5b5087b7af0b6b8b3a29f162a1432f7d",
           "date": "2026-12-10"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
-      "name": "Dilux-Lane-Editorial-Portfolio",
-      "default_branch": "main",
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 29620,
-        "HTML": 18173
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "d22c7518a2b0a1d5ce7f1792aaa38608dc4739a7",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "ecffda84c81efdde911b627a0dd1b7c3f3658678",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "854b76e77ae1aaf98b41faf30f16efa7f98d11dd",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "6f2a403f550fb0a04baf8133755aeadf031b47fa",
-          "date": "2026-12-23"
-        },
-        {
-          "sha": "4eb60f07e57d2b42ba901b828301f888b1962733",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "7c84783ea6f9d6feaba819202b10300f7c16fc61",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "9a3c4b18332a16fce0d824bbc2d7cc0e1d32fcba",
-          "date": "2026-12-12"
-        },
-        {
-          "sha": "44626222c717770f7de7c38bb59b7ae58092b9bd",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "40c8c700c70f1fdae28872c377d9092346b3158f",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "581d3f5fb82d9eadbb4622264c70ec1506cdc2b9",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "5d6db02aa1180628c859c056eec397d1357219a4",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "6f7385518d70d5182ed3e33b82b69b15c3b1c912",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "f6a8e3d13efbc2813261902f474f8a3e14c12cd4",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "7703ee6c2bd2b7cd100dd186e63842f312640257",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "4c08ffea6e05e8ede3c02d7c76a144422c3d2179",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "cfaa54b41ff970e56e7974e4a954f62a145c096b",
-          "date": "2026-12-09"
-        },
-        {
-          "sha": "a388552928ed2d1082fae2a39a62dd01a34d5823",
-          "date": "2026-12-09"
         }
       ],
       "merged_prs": 0
@@ -2907,100 +2338,6 @@
       "merged_prs": 0
     },
     {
-      "name": "Dilux-Lane-Halftone-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 21237,
-        "CSS": 18766,
-        "JavaScript": 12000
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "9e15bcb33f5220b4836602107870074f928e3d53",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "7616a3a022538ae70934daa76dff87acf4723428",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "d522efc3657212cb15304f53cf265bede7ff4e92",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "454ee21049ef56584b929ab5e7a1b0fc80933652",
-          "date": "2026-12-12"
-        },
-        {
-          "sha": "ed46aba36b36395d17adbc3f7f70bdcc4b21cb72",
-          "date": "2026-12-12"
-        },
-        {
-          "sha": "b68c93dab9af1a746d78cee1f56c3efcae959db4",
-          "date": "2026-12-12"
-        },
-        {
-          "sha": "93903648f46476d89b4f5a63d94840eb762a50f7",
-          "date": "2026-12-12"
-        },
-        {
-          "sha": "6f2a8290e336c7422f5af899cc66ba1aac326b11",
-          "date": "2026-12-12"
-        },
-        {
-          "sha": "5b4b6c73eeb454ec4f52ed6c19eaccc589e3b0ba",
-          "date": "2026-12-12"
-        },
-        {
-          "sha": "c53924bcbd2f92a90df506507ee1959a745dd77d",
-          "date": "2026-12-12"
-        },
-        {
-          "sha": "0f0379a0f05a5d036c0afdb5a36c2b818ec445a0",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "43b8d5e3d6e376981225312b3bca43dccde44add",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "187930cfbc5c0131dc56ada99e2eaf494b9826e0",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "5aa9b7f0fdfd99ad80497fc4409153ac9b9de3c3",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "30223c1ca75e0d0cd7e81a2e36be7d49f5eefe98",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "5f737b5bc3cff806e5ab02e6b9dae59457c0f51d",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "1dba9da8f58cd920726307ba47be43a053ae5c95",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "b7a277d60aa9c76956fec94bc88758ec94d85e30",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "a2574c2d179366246f7358edfe5bfeaec4d0f59d",
-          "date": "2026-12-03"
-        },
-        {
-          "sha": "cfb6a6083a6b38166c7f9dc236a96a9a8c69b989",
-          "date": "2026-12-03"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
       "name": "Dilux-Lane-Industrial-Portfolio-Showcase",
       "default_branch": "main",
       "language": null,
@@ -3049,6 +2386,10 @@
       "languages": {},
       "language_excluded": false,
       "commits": [
+        {
+          "sha": "931ba3e9772a9ec39d9dafecde4eb59cb931ac40",
+          "date": "2026-12-29"
+        },
         {
           "sha": "3b680c464137445d3b42b5d91630ccbf408524df",
           "date": "2026-12-11"
@@ -3121,6 +2462,15 @@
       "merged_prs": 0
     },
     {
+      "name": "Dilux-Lane-Monogram-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [],
+      "merged_prs": 0
+    },
+    {
       "name": "Dilux-Lane-Motion-Portfolio-Showcase",
       "default_branch": "main",
       "language": null,
@@ -3161,6 +2511,10 @@
       "languages": {},
       "language_excluded": false,
       "commits": [
+        {
+          "sha": "c48ba9860be602f2585ec17e0916e1c4ed28c5c8",
+          "date": "2026-12-29"
+        },
         {
           "sha": "7c4c1bf8ce2c8c19b0e037b845a68fd94ef10664",
           "date": "2026-12-14"
@@ -3219,12 +2573,34 @@
       "merged_prs": 0
     },
     {
+      "name": "Dilux-Lane-Sketchbook-Showcase",
+      "default_branch": "main",
+      "language": null,
+      "languages": {},
+      "language_excluded": false,
+      "commits": [
+        {
+          "sha": "74424c1bc4e0551f1ddc6a60d632e15cf9814a39",
+          "date": "2026-12-29"
+        },
+        {
+          "sha": "eeb42618cda2210012d34c26d2f8cad08ab4c4ce",
+          "date": "2026-12-29"
+        }
+      ],
+      "merged_prs": 0
+    },
+    {
       "name": "Dilux-Lane-Starred-Repositories",
       "default_branch": "main",
       "language": null,
       "languages": {},
       "language_excluded": false,
       "commits": [
+        {
+          "sha": "d76e114b91a19c297865d6cd62b5b9e80df355fc",
+          "date": "2026-12-28"
+        },
         {
           "sha": "cfe739339c78d3f3bab8184e8129f388d0237b61",
           "date": "2026-12-26"
@@ -3404,6 +2780,10 @@
       "language_excluded": false,
       "commits": [
         {
+          "sha": "09d08c9c58f585c3cd2f4a3a4414c3bc7955a5c3",
+          "date": "2026-12-29"
+        },
+        {
           "sha": "0850a405fbb4a5a47c1ab833abfdbf42ad61bc13",
           "date": "2026-12-11"
         },
@@ -3418,189 +2798,6 @@
         {
           "sha": "1b971e3e210263bc9e8232b99ad7c1baf8a456e5",
           "date": "2026-12-10"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
-      "name": "Dilux-Website",
-      "default_branch": "main",
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 544334,
-        "HTML": 123653,
-        "TypeScript": 54897,
-        "CSS": 3462
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "d1959be7361dc8b250ff23950fa349ae947b76ad",
-          "date": "2026-12-17"
-        },
-        {
-          "sha": "b3f328138043b0cba10e2ac71a873dd04955e7e9",
-          "date": "2026-12-11"
-        },
-        {
-          "sha": "7caa4887193abd1483cba5a830ab6e1aa70f959b",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "61cbf29bb146a02a829c37da0857596890d874a6",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "225bb45dac46140a4f57acad2678e99af2d904c5",
-          "date": "2026-12-10"
-        },
-        {
-          "sha": "3bb7852f43182fabcab17bdb23920740344a4158",
-          "date": "2026-12-09"
-        },
-        {
-          "sha": "d20ac080cf22f44e4784e3090fdd2626184213eb",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "21b61eb97b2570e5a40ea63dd33e18efa5ca0074",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "824d4296c5dfe9fafe8df2c4953c14d69cd67d4e",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "481764d946de8b582a747601347f2452eec42c45",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "15a40bad072a44ed1783e5354e48bc4d34a98aa1",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "93728c20f17d73337aefee5e5f75e41f95b1d033",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "5d2ba41c2188b39d9fe57c4f2b97d9630d5718c2",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "2698d475ba21769c125707a19d88ca1b4ecfe881",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "9f3e5a6ccad570153a43fde64ea82e20e30ee3e5",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "e431b96e99981bf1b41d5867a3d8a88d4a54bb15",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "d79c405c946bc9b39fcaa587fe85f168dcd2e3da",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "f720506b72db0d5ffa08833ef0b2269be82319fd",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "58261b09e7fe3b632b5fcbc50015f5dfc37f15ec",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "9ac1b83aee68065cc13868e521a2d10aa8d35d11",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "3c9c34894244803762a28dad757ffd34920036ba",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "b92b531aa5c6e6579bbe0053902f6ee5381c29c3",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "463c08887fb70138cbb2c690557c9a948332a591",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "502dfc91e8c21edcfe664a36301abfe181f602e8",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "9a5ca2f70cd361d8f751ca223ca22784a6b5cc02",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "c0de5f58c8888489cc40ae24381a644c5877d4f0",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "0717049ca9650f05d7ba98f341cb4efdbe26efcb",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "0defa46efb30852d3b22701606a10796739e8d3d",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "cb1d69205a48491dd7d55f17eeefcb65370d19d6",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "5ffc65f23a55e96b0514a9e9c416be3fe3bf77a6",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "939b1ae62fd6870943608ed41254736de0ed6ed3",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "645b870ea680dfd9595c830c558873c45c1f7ac7",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "b8a96bfafcdc0ad23deea67da1aa4453d91d8e10",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "d9b12d505501a0129347c71ae8466a9c97751a1b",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "70b98244d85db0b08440e29f199cedbc9d5b39ef",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "1b6587b54a509f6a56ff2b3372eee47fbf76836e",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "54584a99f29e30290f064334f57502882e557937",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "a3667906941c06a46da6cbef2017549edd79209b",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "321f751bd7222cba08a70cdb34ecb6ca3858865e",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "5e7d5ddb436fb9de867e0f99fa54389f28078e03",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "30527d0761f835245a91a1bd1383523cca8e1af0",
-          "date": "2026-12-05"
-        },
-        {
-          "sha": "b58a792e4675f4ee4afc009af5713539370ffbb1",
-          "date": "2026-12-05"
         }
       ],
       "merged_prs": 0
@@ -4114,84 +3311,6 @@
       "merged_prs": 0
     },
     {
-      "name": "FolioBlox-Website",
-      "default_branch": "main",
-      "language": "CSS",
-      "languages": {
-        "CSS": 12021,
-        "HTML": 11364,
-        "JavaScript": 5516
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "3deda75d174679916388d4f8913da5ddd2432ffb",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "a1a8275481ef83083f13483199a745331bc02c10",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "d945e2101fc89e12c045fee118bb6d9123cf0aa2",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "cb2f42d2da7a4b2574a15cf15b9e6a4be37af2a4",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "a7198e1192dbba3690e1f3b1e3f2ad3eefb34ec3",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "9cf5ffeb2426c99cdd00048ac26867118ce60169",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "f311cdb275eb2a16e3be4b304058a65692374010",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "9752c548cb7f4d9e1686d35c9b949b72869a359e",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "2739f5375c3ea28ff46a299f3c4afd155d27faa4",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "4109ffcae5be65f679ca1c7b5a8fbe8a1d7794d0",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "c6c2bdeddf7a5f126494f657cfdb9f4355a04e36",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "dd9090b6368c99a34a866d8eb3d79643f4c2bf66",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "98a960259191163ecda3db7f32f23f2c33fb60ab",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "fc28311d8a604b4c4a87fbba20f1adddde3f5139",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "bf43092dcfac1e83b15b8f3c115a6f42f645479b",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "41a7efa8077d9a7d9765742ca3c240c09a5b11f5",
-          "date": "2026-12-17"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
       "name": "FolioBlox-Website-Showcase",
       "default_branch": "main",
       "language": null,
@@ -4287,60 +3406,6 @@
         {
           "sha": "766c291eef505d40b81b22ce5bf7a350eac0c13b",
           "date": "2026-12-10"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
-      "name": "Glasshaven-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 23646,
-        "CSS": 19165,
-        "JavaScript": 13000
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "41876f6871cc1a546523f333ecdbdcf678128a3b",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "8d5d6bd8b2f8322957187fd608fc530d40c1d727",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "39c05894b467997f5959650332aa0300d3dde1df",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "0f4d29964bf35b1d5de1f8b15972b3b9efa7b612",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "a42e039930b44a525e012c5ff78d36620a8b0d50",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "a2de503f0195e3b4a53056092514aba9c747397f",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "b3e508195caf76ef95022e7be927144d16a3e32a",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "e70917da3b700fa648e44f183185da8f8fdbe1ba",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "f67bc80bee9a2d40db7a02d8fed3310834edf194",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "92fc29698207e3b484d6d1ffc93ba18e79cb5697",
-          "date": "2026-12-15"
         }
       ],
       "merged_prs": 0
@@ -4505,147 +3570,6 @@
         {
           "sha": "8c21b112ee18a195fe6c7c4485e60091c8a8b167",
           "date": "2026-12-03"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
-      "name": "Holmchrome-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 6351,
-        "JavaScript": 4788
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "0444cdc94ce371e7c257dbd6b9aa444e01ce46c4",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "7a3d85bd4550ab3c8aecbd40885d441fc6e468bd",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "9135ce1fdf866c313691bcd4f33c129a638afc06",
-          "date": "2026-12-23"
-        },
-        {
-          "sha": "f05cf48f303d71761187956eed6d405e0952d68c",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "a0fd9924103ff57e416207c09a3d0cf47cbfca23",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "d4f4691eed189ecb9fc5f7959f8cb454619c8802",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "05a11725830dacfa1f057c1b8d4bb2ba5031b00a",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "e19f7ec07eec0fdbb085a7de8bf7625213b8c1fb",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "76b260a7091bc1bef5d42fcdf4f360b8590d78de",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "f0fecfc11dd84f99a05d7ca7248d40e3db9886ad",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "14909a002b1b64a6cf51c146d9669fc53aa72e35",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "07f8074d484372aa14a24cde21bc3275a02054b7",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "06c552f1e9f6747c1aeb5472e25037422cbbf572",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "488e0aaa275c6a38661e7ff1d3cb84e93b581eb0",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "29db49a6985046c5c1038e1a603ae384de5cfc4a",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "bee62f50d3cecd68a6987234a5dd5e0b95741b7d",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "279153942fc9b5e6fa7558ce5e6de5bc87908386",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "de2758531fbc8cdf06f486c19947f4bb4a852a1f",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "ea99d6574d035f49ac136e73bc0fe174a9650b99",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "e54af153aa4ec26409c17b220ff690ef49ad20d1",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "dea62a26ca16f60cb4ebc03a0a9153f3b4dcc498",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "416f149247bf18e165e3abb5935a7f9275caa19e",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "b97654917b4b4289bc93ed1e0a4a1fc51e6bd533",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "3c6d0c8117c6a1269213addf53e3175f090e1fa5",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "d8c582f52b0cf460e4cad2e8bc56f3da0053e6ec",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "24a16517435937d99d7226976f2200bdba69cc5b",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "32686a71fe9d6058b77d6b712295a0da3619d929",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "dc10556a9e1cdc2370688abd154eeeb9cedb8c7a",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "6bda432f399a89559aab4dd3f737d7c0aa0a1b83",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "8d8306f4e85addc085b7ff34a77eaf85599d33d7",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "bb1159cf994c541f1bc9db9e9dbceb943d0f7411",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "f3f6a6ab74983ac7e4761de570e5b8a6daefce16",
-          "date": "2026-12-14"
         }
       ],
       "merged_prs": 0
@@ -4875,88 +3799,6 @@
         },
         {
           "sha": "449689edc5d489ea276bd341ef2d62c5e6e0e855",
-          "date": "2026-12-15"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
-      "name": "Midnight-Moon-Tattoo-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 133123,
-        "CSS": 25376,
-        "JavaScript": 12677
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "286ad0df57c74028354c32c15bb0907a8bdfa793",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "e327ea6ea1c6f2f2c5d5e83522813c3f12cf46fd",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "7d2885a4fbfc6b748c2fa0e9689e8f6c26bef037",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "395f65cd87bfb6853d203cd2cb0a6414f81f8f41",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "1990a02491a9ff6bae222daf3f3167d95a959ef8",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "fd46db09e58f56e0671ef51177b5130a64cccd5c",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "59e3eac4f2d8c3f1ea1ff77934a514100b9712d4",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "0244f467282da80beb7d38c02308eb62dae67784",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "b772dbb2276d2033d25667af730f9877fb7b386d",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "8af0565a8f07244653546448c6be4a018f8afe3e",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "d4f926b91f16bd8466d33479d01c44cae0c9a9a9",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "3d4e89667f35d68c50e5dfa78da4947b106be483",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "95f8b7a2fc9583f227b5343fe97c1971001b59fb",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "d541a94412a2bd5bb08ccbdf4aa2f49c49e519f2",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "fa71f5826eb2f9ab6a70830d86f31f8cadbebbb1",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "5ffdab4d5e6bfbc8f84130a476587e0d76a28c86",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "7bf893507071ce284ce668cf129deff2989e933b",
           "date": "2026-12-15"
         }
       ],
@@ -5207,196 +4049,6 @@
       "merged_prs": 0
     },
     {
-      "name": "Project-Cult-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 363952,
-        "JavaScript": 298869,
-        "CSS": 206949
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "d003fea7c25bf71c06029bcc440e5660b0b9e7d9",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "29675e5f63d77dbe1580e71c8fe9ae3d6f8cb18b",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "2c014c2d955bc80b36c258c38a23dda55c2c1182",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "50055573ad321e6a2a158b7a4217ca68b9b2819c",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "25cd37cea385581ac90670331950c00916b26b45",
-          "date": "2026-12-23"
-        },
-        {
-          "sha": "c406eb3fd002314fd5ea0483e185071ce0c55aba",
-          "date": "2026-12-16"
-        },
-        {
-          "sha": "fe214a2d551657bcae49329928c53e574a689dd2",
-          "date": "2026-12-16"
-        },
-        {
-          "sha": "4a0f312c83c35ffe7a18b060946ad03305a21e5d",
-          "date": "2026-12-16"
-        },
-        {
-          "sha": "f3f0993d597aca2993e83dc3788f0a272434f74c",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "f28915b07846e8065fbd0aff7e002b8dfa8f2edd",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "dfcd04c6aee21212fb6b69b3aa9cb26c739445c4",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "c4ef966848865c48082a001b1aca1cc0d4ec5648",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "5f639f4f0af8dc55ba202088462b5831891626ef",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "9079f7f70720e4d9d818344a5a234eacc13d9026",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "1bea95851f3dcb9baf34c0577ad45687c0a3ef99",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "d72427e4e52b5496791052d3234b61e008ddde37",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "94a50c0caeaab6cf66bf8125584eb5a1f402c0eb",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "a27cf3f07c0043827a334f601461187641a6bc07",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "5f1f55a0a5d3991d59af326a8dddb7eb4190cbc2",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "e62ffa2b6dfc9f0e80cb1c52471a9d65b0095fb1",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "4f13e0645136c971f06f4a6522c31fa7f5eea3fb",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "e5300db8ae24b8d0bc59a22ec8258354480c7e02",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "a62f881589e0c7103c1ef5e1c0a26c0eec5eb9a0",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "fc07437a054a7dfb0afce495d318d0be72b7c846",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "d26be5a54319f6c55c9c6af5c64570ba32248490",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "3393e34b41b653a16da01a2c78e8aee1e2ef9d0d",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "1d4023a34838b905b74a3f3341781c3ed043bd01",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "5c62f0270cb3f7dba586feaa4c9d63ec707bca77",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "62d74b90347cee633bfa5a7b0f5854f05eb4598b",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "6f34831c21858aa07dc1c4bc835019ad059295f5",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "1846180e2804c500b2c5d211ee3c6410014c1fcc",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "a6e247d1444cc53ad847daecd14c75270dca08cc",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "1b5835bcb3f13c61b4266f3d0e07feb3bd172484",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "4d64ba98c546a2f87dc4ae4bc60194e86a0bb8c8",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "849b74aef6f3c7fd967b50fc169ee88ba2c12d5d",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "b1b825e7a012aaae4e99f029fe83a31f4cf65d1e",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "7488437935ae45a8c80d36c03353dfecd451d124",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "e86ab3f9fe260886f821ebe113ba3b9b906f48ea",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "90aa1789f1caae9bb8eafe3e11fd422b8632cf2d",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "ff2150ec71ec4528356908bbc02e3ed71f37bff0",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "b965885cbe68b6ab58c3f9ac5489bbcaeeeccdc9",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "974120b4f72c65f4b854098db61a0213253c95a8",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "59b54f3c2633dc90a7493743913d9b4f8a1f92dd",
-          "date": "2026-12-14"
-        },
-        {
-          "sha": "6d1dce9c7443b16aca2f9f5caa42c265edc2a830",
-          "date": "2026-12-14"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
       "name": "Radhimaa-Website-Showcase",
       "default_branch": "main",
       "language": null,
@@ -5438,76 +4090,6 @@
         {
           "sha": "8f1ed831b9d78df87b766eddb820fec1d62fc09c",
           "date": "2026-11-28"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
-      "name": "Ramani-Talkies-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 36045,
-        "CSS": 29850,
-        "JavaScript": 7554
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "3ac733351529bad05e45a7622e6b4b15750b67b4",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "2fbd02c60b2b59341ccbd7f8c5e4b8c481cd1a2e",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "10ae757783788763a3794990ab4095bedfe5af00",
-          "date": "2026-12-23"
-        },
-        {
-          "sha": "b9bf883601ecab0e101bb4feac60912db372298f",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "8931e32cd27ea7b9acb46e31212ad567917e4bfc",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "5f70b3ee6cf464193b6ca6f6c96810763f3848b9",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "afc1917d00b352dc35a72fd489df4d7f0e4acd6a",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "97de1f1a3823271ca5704302678feea16dd11412",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "b2c59a82e678d6dc559023000342ce6142be5b85",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "60351b716c029cc9eb44bc39a8c045b6d3306b0b",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "d05c44fe4d003e96d219655e6a86b3c941467612",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "10dbbc908d74015324e5f373ba56419dabbceeb2",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "c6a85aacf753ec137de93770538f9528bd67ab73",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "6730aa25b4f59b195c26e11a8ca61139849fdb43",
-          "date": "2026-12-15"
         }
       ],
       "merged_prs": 0
@@ -5735,164 +4317,6 @@
       "merged_prs": 0
     },
     {
-      "name": "Skydrone-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 44592,
-        "CSS": 26261,
-        "JavaScript": 15195
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "b80ec9bfe0e54757c73f8f62e8e63136d9f62431",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "66f888742ba277e7bcf78ab1fee3610cc154b192",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "ff5b7f5cecdb9692a70456c938d5d82571d2edd0",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "811c2c6ff3e731f359e5e62f1f36f5321854ad50",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "38c2782b9982a999fab395ac20075b23029f95cf",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "40c011eeebff3ed542d4cad0400e3ebdf874329e",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "b38006ffea739184834859064c3c6685c3bac6fb",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "c59d185adb18c289d723fb42de2a826112f376bd",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "c60da21b2464ccbbc5550f26d4ae7af045923b00",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "1b3d01d96830a24adfb989455959d2a7fb54a622",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "090341efad54cd3c9fe4c5c6901337deb1da9f9d",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "8b183eaa67618f729dde5055f56d2add8c5e1f8d",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "49930c76dff972fa2625690fdb2eb20c91dc5339",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "263979e6e0ad84c3558d1255c24539effd5789bd",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "107217139ec57af95cafb2b3e4e4865021780d1e",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "1d8d8260263a9ae97310328be2ad71264ab38585",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "00fa45bc7143fe7d42e9a945d330099e4da475a8",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "f9a5a3290cfc42807ce9a949d79ec021c721da7a",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "ac2589643f5cf18dbecf26476c064ef2721241ae",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "22f041cf6b622a9e222e926e1a056bf697153fa0",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "b67e158e436bc6eb03e7cee4cf2e9c178d953c58",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "80eb064803c8b457aef51257d540cf64578460ee",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "5e78d7c8f6e94cc6d5b0105192547d4dce739749",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "f4b1ac62a750df30114649028d72f297b0af8fec",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "4d1dc764e6e5a481d3c622eb6aa228c10394e7b6",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "4c764e26e21412d714d1482f0802285811c9219e",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "ef8ad854aead88690acda58b0865718a21b6d61c",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "01504212db975dace6803589c14ff2353ea4e683",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "637df1fff31b7be6f1f75985181728e0e3fc56c4",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "61feee698e13e25a543e93f64805e5007bd80a29",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "f1a7be0c2326688a12018ad14fa72acbf30ddca2",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "e8792f6f9ebb49e0a68c2a922ae355f8a0e596ec",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "37465a7f9198a0ff615611ccb97d8fdaec734444",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "45c483b63f12621e382eff5e49b20ed589ad13fc",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "46f2d90f854da241df837f3d94c7f46774add11d",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "8adab48fa6083628bae00fb93c1b3af9331b5037",
-          "date": "2026-12-15"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
       "name": "Skydrone-Website-Showcase",
       "default_branch": "main",
       "language": null,
@@ -6091,76 +4515,6 @@
       "merged_prs": 0
     },
     {
-      "name": "Tattoo-Studio-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 25184,
-        "CSS": 24564,
-        "JavaScript": 15800
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "3100822839d928175b173832c6a10f3c8d1148cc",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "b40024f0d5078140f18017d7bb0c3aad953d82f8",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "40940d0ca6631fd6bcf457ff44e31fadfb2d9e5a",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "0cc47979aa0be64eb1ed680087cba40c499bfb85",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "c97f070ad10d1027cce369074d9054415cba18bd",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "76e8571da274ed9911fd6e0c1c1b8c0e80b494ee",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "682cb36eb08c39de8f7642081c8f9310e1d1031b",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "ab9c9ab76d9970f48500296eedbbed11f950e347",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "ade54f49a4c458e1f68accf81b9c4c46fe1705d0",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "0385551e70d1e22695cf5a22cb4cda602c561f51",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "d0d998af94eba90b2114323891c4c9e6a37221ce",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "3a4a3f1e3bbbbce39414bca003b8d91fbc51bcbc",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "f9d025d616a22b8374d7fefe0dcc4159fde76f21",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "70f12847af8ac161c5a464f11407872a1d896a95",
-          "date": "2026-12-15"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
       "name": "Tattoo-Studio-Website-Showcase",
       "default_branch": "main",
       "language": null,
@@ -6201,72 +4555,6 @@
         },
         {
           "sha": "836b8ed464a0591bd3d5d60939ce0dc2913e3bbf",
-          "date": "2026-12-15"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
-      "name": "Tattoxa-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 28826,
-        "CSS": 25041,
-        "JavaScript": 10504
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "60d2b671b3b57ec3d81b3f85624f42fef7e9ff9f",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "749349019cc7c737ff5ac21c33134e2895e0e212",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "8037995ff1e75e7ffbf97d9e31f22d976e527197",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "dd0445dbf010f5aba3ad1dd62c52e07b7b05fb60",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "7e9c9fb25a2592808321b1ae86ec2d61ece78080",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "01c9ee063085c10fc0275fff585f031c6043e72a",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "a24c25859ddfd11b52b3af5369af8150c79de8bc",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "aa56d45960d5a9e46b52a08024037561f4cb6a44",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "3c7f5134b0d43bd4562a016fec8a70d3f22d7acc",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "7ce40fa3b07404af7e72dddaa6f6de084d7a6425",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "4f293ba5d56b8302db8b8274bacae77516555616",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "7c27ac2509424dc1601f7bb193fd0d0d4c82449a",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "03c5dfeb30af1584b7672ed89ae4a7e392422ed0",
           "date": "2026-12-15"
         }
       ],
@@ -6590,6 +4878,10 @@
       },
       "language_excluded": false,
       "commits": [
+        {
+          "sha": "77035cc49da935263e1f13e14c0ccdc201f2e8e3",
+          "date": "2026-12-29"
+        },
         {
           "sha": "1708d6f0e59d5c7c2f933923c42a75a345471593",
           "date": "2026-12-28"
@@ -7022,89 +5314,6 @@
       "merged_prs": 0
     },
     {
-      "name": "Visio-Vera-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 305608,
-        "Shell": 36411,
-        "CSS": 9460,
-        "JavaScript": 3606
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "55adbe297c673bb4816925c6dd41c03296a2a9ce",
-          "date": "2026-12-15"
-        },
-        {
-          "sha": "51da0348e11f8ab3a4e8cbeac68b8aa509079eb9",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "bbbded6418a9ec19b82f8284c24ac624c5d94c90",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "27b7e2314fc99bf2910f9f0bce2f64711893b24e",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "74b37847619fc23d737258e5a5f02c40b75fae50",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "599e5c7b51d4aa684b209db423e624e2a8833558",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "2bd300632d6e3d43574f810bd951427fc52e9e16",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "8f2cb38f4b0d42ba54a703c2bc917da408107f25",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "cf58a0f8388488fd54aac318e4cf6a55e7ac81e7",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "2d5a9205aa2b26a73365c3c11b26ba7bf3523fe9",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "73c581a977c441c3a5659f0b378cbaad805edfcf",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "4389d006e261a94f0134879388882bf632b21a97",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "98d196a2c2e83bfe369cc0690d14c01174ea2f36",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "e8b6f099f2451de9fb6e27b1c6a6af1e55bd5bdc",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "f096ca27b79a9ece338a5d29198c5f9fb345761d",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "247b3c31cc2d8924066db54c1d7c36d8ab1b48e0",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "acbbe983d27a10a564c020b8331aeac46c34f874",
-          "date": "2026-12-13"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
       "name": "Visio-Vera-Website-Showcase",
       "default_branch": "main",
       "language": null,
@@ -7296,74 +5505,6 @@
         {
           "sha": "5b45e2093b8da6588618496c057b828e534cb142",
           "date": "2026-12-15"
-        }
-      ],
-      "merged_prs": 0
-    },
-    {
-      "name": "Zubi-Tattoo-Website",
-      "default_branch": "main",
-      "language": "HTML",
-      "languages": {
-        "HTML": 255646
-      },
-      "language_excluded": false,
-      "commits": [
-        {
-          "sha": "69bee8f48246da1c34c10a5fadac8f5cfa34c442",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "f9ef0bb0ad35f3c9fdee588aecd202043aea976a",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "7b76b9dfeae0f9efb3a87b3ee21d0dd50a7e7805",
-          "date": "2026-12-26"
-        },
-        {
-          "sha": "d9d17c92afd544abefdbf1804806df1c1cbb4ca4",
-          "date": "2026-12-16"
-        },
-        {
-          "sha": "a572a3ddcd01b63cb44351ebcfc0e94151e78ba7",
-          "date": "2026-12-16"
-        },
-        {
-          "sha": "8a564bf09ff6b118bee51a3b54b6f158c36ea9dc",
-          "date": "2026-12-16"
-        },
-        {
-          "sha": "5ddfd191d281567275ddabc5e06bcba5fc78e1e8",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "cabd4ca9630c10f383261f71cbb63ea166f27965",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "60ad9197100cc9b7c68406b5ac0f91890b7852b5",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "d3264d2f0f67bfdcb0a54e8413409579ccdf9df8",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "6409f13b756e6283e28f34f89de5807f908292e1",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "a2ddef28f6d1b30a69b8a8cb0067ec474e8570ee",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "50c8ed791864a73b5382e129f4885d7ec81de2c1",
-          "date": "2026-12-13"
-        },
-        {
-          "sha": "78216c2d857b31934bc2f020255b27831d501d45",
-          "date": "2026-12-13"
         }
       ],
       "merged_prs": 0
